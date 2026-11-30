@@ -1,899 +1,150 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Siddharth Bhat · Issue Nº120 · I build enterprise software with AI</title>
-<meta name="description" content="Siddharth Bhat — full-stack developer building enterprise-grade software with AI, at lower cost and in less time. Projects, resume and a little playground.">
-<meta name="theme-color" content="#f2ede3">
-<meta property="og:title" content="Siddharth Bhat · Issue Nº120">
-<meta property="og:description" content="Enterprise software, built with AI. Less cost. Less time.">
-<meta property="og:type" content="website">
-<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,300..800&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=14">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Siddharth Bhat | Full-stack developer</title>
+  <meta name="description" content="Siddharth Bhat, MCA student and full-stack developer. I build enterprise software with AI, at less cost and in less time. Fourteen projects, from AI video tools to a 3D game you can play in the browser.">
+  <meta name="theme-color" content="#F8F2E7">
+  <meta name="author" content="Siddharth Bhat">
+  <link rel="canonical" href="https://sidxcodes.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Siddharth Bhat | Full-stack developer">
+  <meta property="og:description" content="I build enterprise software with AI, at less cost and in less time. See fourteen projects and play Rustbound in your browser.">
+  <meta property="og:url" content="https://sidxcodes.github.io/">
+  <meta property="og:image" content="https://sidxcodes.github.io/assets/work/rustbound.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg?v=20">
+  <link rel="preload" href="assets/fonts/bodoni.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/bodoni-italic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/jost.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css?v=20">
+  <script>document.documentElement.classList.add("js");</script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"Person","name":"Siddharth Bhat","url":"https://sidxcodes.github.io/","jobTitle":"MCA student and full-stack developer","email":"mailto:pbhat554@gmail.com","address":{"@type":"PostalAddress","addressLocality":"Karwar","addressRegion":"Karnataka","addressCountry":"IN"},"sameAs":["https://github.com/sidxcodes","https://linkedin.com/in/siddharthxcoder","https://www.hackerrank.com/profile/pbhat554"]}
+  </script>
 </head>
 <body>
+  <a class="skip" href="#main">Skip to the content</a>
+  <svg class="trace" aria-hidden="true"></svg>
+  <div class="progress" aria-hidden="true"><i></i></div>
+  <span class="cursor" aria-hidden="true"></span>
 
-<div class="press" aria-hidden="true"><i class="r1"></i><i class="r2"></i><i class="r3"><span>printing issue nº120…</span></i></div>
-<div class="grain" aria-hidden="true"></div>
-<div class="dot-cursor" aria-hidden="true"></div>
+  <header class="nav">
+    <a class="mono" href="#top" aria-label="Siddharth Bhat, back to top"><span>S</span><i aria-hidden="true"></i><span>B</span></a>
+    <nav aria-label="Main">
+      <a href="#work">Work</a><a href="#skills">Skills</a><a href="#story">Story</a><a href="#discover">Me</a><a href="#contact">Contact</a>
+    </nav>
+    <a class="btn btn-line nav-cv" href="assets/Siddharth-Bhat-Resume.pdf" target="_blank" rel="noopener">Résumé</a>
+  </header>
 
-<!-- ============ MASTHEAD ============ -->
-<header class="mast" id="mast">
-  <a class="logo" href="#top" aria-label="Siddharth Bhat, back to cover">
-    <svg class="logo-mark" viewBox="0 0 40 40" aria-hidden="true">
-      <circle cx="15" cy="20" r="12" fill="#2b3bd6" style="mix-blend-mode:multiply"/>
-      <circle cx="25" cy="20" r="12" fill="#ff48b0" style="mix-blend-mode:multiply"/>
-    </svg>
-    <span>sb—120</span>
-  </a>
-  <nav aria-label="Sections">
-    <a href="#work">Work</a>
-    <a href="#skills" class="opt">Skills</a>
-    <a href="play.html">Play</a>
-    <a href="#resume">Resume</a>
-    <a href="#contact" class="opt">Contact</a>
-  </nav>
-  <span class="issue">Issue Nº120 · Nov 2026</span>
-</header>
-
-<main id="top">
-
-<!-- ============ COVER ============ -->
-<section class="cover" aria-label="Cover">
-  <span class="reg tl" aria-hidden="true"><i></i></span><span class="reg tr" aria-hidden="true"><i></i></span>
-  <svg class="blob b1" viewBox="0 0 200 200" aria-hidden="true"><path fill="currentColor" d="M43.6,-63.3C55.4,-52.4,62.4,-37.1,67.7,-21C73,-4.9,76.7,12,71.4,25.5C66.1,39,51.9,49.2,37.3,57.6C22.7,66,7.7,72.7,-8.6,75.4C-24.9,78.1,-42.5,76.7,-53.2,67.3C-63.9,57.9,-67.8,40.5,-71.2,23.6C-74.6,6.7,-77.5,-9.7,-72.2,-23.2C-66.9,-36.7,-53.4,-47.3,-39.3,-57.7C-25.2,-68.1,-10.6,-78.3,3.4,-83C17.4,-87.7,31.8,-74.2,43.6,-63.3Z" transform="translate(100 100)"/></svg>
-  <svg class="blob b2" viewBox="0 0 200 200" aria-hidden="true"><path fill="currentColor" d="M38.8,-52.6C50.2,-45.4,59.3,-34.1,64.8,-20.6C70.3,-7.1,72.2,8.6,66.7,21.2C61.2,33.8,48.3,43.3,34.8,51.6C21.3,59.9,7.2,67,-8.6,69.9C-24.4,72.8,-41.9,71.5,-52.5,62.3C-63.1,53.1,-66.8,36,-69.4,19.6C-72,3.2,-73.5,-12.5,-67.4,-24.9C-61.3,-37.3,-47.6,-46.4,-34.1,-53C-20.6,-59.6,-7.3,-63.7,4.7,-70.1C16.7,-76.5,27.4,-59.8,38.8,-52.6Z" transform="translate(100 100)"/></svg>
-
-  <div class="wrap">
-    <div class="cover-top">
-      <span>Issue Nº120</span>
-      <span>A zine about building things</span>
-      <span>Nov 2026 · Free for recruiters</span>
-    </div>
-
-    <h1 class="cover-name">
-      <span class="sr-only">Siddharth Bhat</span>
-      <span class="row" aria-hidden="true"><span class="over"><span class="l l-blue">Sidd—</span><span class="l l-pink">Sidd—</span></span></span>
-      <span class="row" aria-hidden="true"><span class="over"><span class="l l-blue">harth</span><span class="l l-pink">harth</span></span></span>
-      <span class="row" aria-hidden="true"><span class="over"><span class="l l-blue">Bhat.</span><span class="l l-pink">Bhat.</span></span></span>
-    </h1>
-
-    <div class="stamp" aria-hidden="true">
-      <svg viewBox="0 0 200 200">
-        <defs><path id="ring" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0"/></defs>
-        <circle cx="100" cy="100" r="96" fill="none" stroke="currentColor" stroke-width="3"/>
-        <circle cx="100" cy="100" r="60" fill="none" stroke="currentColor" stroke-width="2"/>
-        <text font-family="JetBrains Mono, monospace" font-size="15" font-weight="700" fill="currentColor" letter-spacing="3.2">
-          <textPath href="#ring">SIDDHARTH BHAT ✺ BUILT WITH AI ✺ ISSUE Nº120 ✺</textPath>
-        </text>
-      </svg>
-      <span class="core">AI×DEV</span>
-    </div>
-    <span class="sticker" aria-hidden="true"><span class="dot"></span>Open to work</span>
-
-    <div class="cover-grid">
-      <p class="pitch rv">I build <span class="serif">enterprise software</span> with the power of AI. <span class="hl">Less cost. Less time.</span></p>
-      <div class="cover-side rv d1">
-        <p>Full-stack developer and MCA student. Real-time platforms, offline-first apps and ML tools, designed, engineered and shipped end to end.</p>
-        <div class="cover-ctas">
-          <a class="btn solid" href="#work">Read the work <span class="arr">→</span></a>
-          <a class="btn pink" href="assets/Siddharth-Bhat-Resume.pdf" download>Resume <span class="arr down">↓</span></a>
+  <main id="main">
+    <!-- ------------------------------------------------ hero -->
+    <section class="hero" id="top">
+      <div class="hero-copy">
+        <p class="eyebrow" data-in>MCA student &amp; full-stack developer</p>
+        <h1 aria-label="Siddharth Bhat"><span class="line" aria-hidden="true"><b>Siddharth</b></span><span class="line" aria-hidden="true"><b><em>Bhat</em></b></span></h1>
+        <p class="lede" data-in>I build enterprise software with AI, at <em>less cost, in less time.</em></p>
+        <div class="row" data-in>
+          <a class="btn btn-fill" href="#work">See the work</a>
+          <a class="btn btn-line" href="https://sidxcodes.github.io/rustbound/" target="_blank" rel="noopener">Play my 3D game</a>
         </div>
       </div>
-    </div>
-  </div>
-</section>
-
-<div class="ticker" aria-hidden="true">
-  <div class="ticker-track">
-    <span>Enterprise software</span><span>Built with AI</span><span>Less cost</span><span>Less time</span><span>Real-time</span><span>Offline-first</span><span>Full-stack</span><span>Shipped, not slides</span>
-    <span>Enterprise software</span><span>Built with AI</span><span>Less cost</span><span>Less time</span><span>Real-time</span><span>Offline-first</span><span>Full-stack</span><span>Shipped, not slides</span>
-  </div>
-</div>
-
-<!-- ============ CONTENTS ============ -->
-<section class="page" id="contents" aria-labelledby="contents-h" style="border-top:0">
-  <div class="wrap">
-    <div class="folio"><span><b>p.02</b> — Contents</span><span>In this issue</span></div>
-    <div class="contents-grid">
-      <div class="rv">
-        <span class="kicker ink-pink">Contents</span>
-        <h2 class="h-section" id="contents-h">In this <span class="serif">issue</span></h2>
+      <div class="hero-art" aria-hidden="true">
+        <div class="arch"></div>
+        <div class="machine" id="machine"></div>
+        <svg class="seal" viewBox="0 0 160 160"><defs><path id="seal" d="M80 80m-58 0a58 58 0 1 1 116 0a58 58 0 1 1 -116 0"/></defs><text><textPath href="#seal" textLength="356" lengthAdjust="spacing">imagined with care · built with code ·</textPath></text></svg>
       </div>
-      <div>
-        <ol class="toc rv d1">
-          <li><a href="#pitch"><span class="n">p.04</span><span class="t">The pitch</span><span class="d">why AI × me</span></a></li>
-          <li><a href="#work"><span class="n">p.06</span><span class="t">Features</span><span class="d">thirteen things I built</span></a></li>
-          <li><a href="#skills"><span class="n">p.18</span><span class="t">Sticker sheet</span><span class="d">skills, peel &amp; stick</span></a></li>
-          <li><a href="play.html"><span class="n">p.20</span><span class="t">Back pages</span><span class="d">a 3D game, snake, puzzles &amp; toys</span></a></li>
-          <li><a href="#resume"><span class="n">p.24</span><span class="t">Take-home copy</span><span class="d">the resume</span></a></li>
-          <li><a href="#contact"><span class="n">p.26</span><span class="t">Say hello</span><span class="d">colophon</span></a></li>
-        </ol>
-      </div>
-    </div>
-    <div class="editor-note rv d2" style="margin-top:clamp(40px,6vw,80px);max-width:560px">
-      <div class="letter">
-        <p><b>Editor's letter.</b> Most portfolios are templates. This one is a zine: two inks, real paper grain, every drawing hand-coded. It's how I like to build software too: on purpose, and nothing extra.</p>
-        <p>Have a look around. Try the console on p.20, and grab the resume on your way out.</p>
-        <p class="sig">— Siddharth</p>
-      </div>
-    </div>
-  </div>
-</section>
+      <ul class="hero-foot" data-in>
+        <li><i class="dot"></i> Open to internships &amp; full-time roles</li>
+        <li>Karwar &amp; Mangaluru, Karnataka, India</li>
+        <li class="scroll">Scroll, and watch it build</li>
+      </ul>
+    </section>
 
-<!-- ============ PITCH ============ -->
-<section class="page pitch-page" id="pitch" aria-labelledby="pitch-h">
-  <div class="halftone-corner halftone" aria-hidden="true"></div>
-  <div class="wrap">
-    <div class="folio"><span><b>p.04</b> — The pitch</span><span>Why AI × me</span></div>
-    <span class="kicker">The pitch</span>
-    <h2 class="sr-only" id="pitch-h">The pitch</h2>
-    <p class="big-claim rv">Enterprise software used to take <span class="strike">a big team and a long year</span>. I bring it with AI, at less cost, in less time.</p>
+    <!-- ------------------------------------------------ quote -->
+    <section class="quote" aria-label="A quote">
+      <div class="sparks" aria-hidden="true"></div>
+      <figure>
+        <blockquote class="words" data-words>“Dreams transform into thoughts, and thoughts result in action.”</blockquote>
+        <figcaption>A. P. J. Abdul Kalam</figcaption>
+        <p class="mine" data-in>So I take what I imagine, turn it into code, and bring it to life.</p>
+        <p class="sign" data-in aria-hidden="true">Siddharth</p>
+      </figure>
+    </section>
 
-    <div class="stats rv d1">
-      <div class="stat"><div class="num" data-count="47">0</div><p>REST endpoints in TaskFlow</p></div>
-      <div class="stat"><div class="num" data-count="69">0</div><p>Automated tests in CrowdMate</p></div>
-      <div class="stat"><div class="num" data-count="10">0</div><p>ML models compared, honestly</p></div>
-      <div class="stat"><div class="num" data-count="4">0</div><p>Platforms: web, desktop, Android, iOS</p></div>
-    </div>
+    <!-- ------------------------------------------------ quick look -->
+    <section class="quick wrap" aria-labelledby="quick-h">
+      <div class="quick-head" data-in><p class="eyebrow">In a hurry?</p><h2 id="quick-h">The <em>20-second</em> version</h2></div>
+      <dl>
+        <div data-in><dt>What I do</dt><dd>Full-stack apps and AI tools with React, Angular, Node.js, FastAPI, Python and Flutter, on web, Android, iOS and Windows.</dd></div>
+        <div data-in><dt>Studying</dt><dd>MCA at St Aloysius (AIMIT), Mangaluru, graduating in 2027. BCA with 8.2 CGPA, Distinction.</dd></div>
+        <div data-in><dt>Proof</dt><dd><b data-count="14">14</b> projects, from a 3D game to AI video tools. <b data-count="108">108</b> tests in HypeSift AI alone.</dd></div>
+        <div data-in><dt>Looking for</dt><dd>Full-stack or AI developer internships now, full-time roles after my MCA.</dd></div>
+      </dl>
+    </section>
 
-    <div class="process rv d2">
-      <div class="step"><span class="ix">01</span><h4>Frame</h4><p>Understand the business problem, the users and the roles before a single line.</p></div>
-      <div class="step"><span class="ix">02</span><h4>Architect</h4><p>Pick boring, proven pieces: auth, RBAC, data model, real-time where it pays.</p></div>
-      <div class="step"><span class="ix">03</span><h4>Build × AI</h4><p>AI writes the scaffolding; I own the logic, the reviews and the edge cases.</p></div>
-      <div class="step"><span class="ix">04</span><h4>Prove</h4><p>Tests, accessibility audits and CI, so it's shippable, not a demo.</p></div>
-    </div>
-  </div>
-</section>
+    <!-- ------------------------------------------------ work -->
+    <section class="work wrap" id="work" aria-labelledby="work-h">
+      <div class="head" data-in><p class="eyebrow">Selected work</p><h2 id="work-h">The <em>workshop</em></h2><p class="sub">Every project started as an idea on paper. Open a blueprint to see how it was built.</p></div>
+      <div class="plates" id="plates"><noscript><p>Please turn on JavaScript to see the projects, or visit <a href="https://github.com/sidxcodes">github.com/sidxcodes</a>.</p></noscript></div>
+    </section>
 
-<!-- ============ WORK ============ -->
-<section class="page" id="work" aria-labelledby="work-h">
-  <div class="wrap">
-    <div class="folio"><span><b>p.06</b> — Features</span><span>Selected work, 2025–26</span></div>
-    <div class="work-head">
-      <div class="rv">
-        <span class="kicker ink-blue">Features</span>
-        <h2 class="h-section" id="work-h">Things I <span class="serif">built</span></h2>
-      </div>
-      <p class="lede rv d1">Thirteen projects, from a role-secured team platform to an offline file-transfer app, a flight recorder for outages, a pothole mapper that rides along on your commute, a gateway that cuts AI bills and a clipper that turns long videos into ready-to-post shorts. Every drawing on this page is hand-coded in two inks. Tap <span class="mono">see it</span> for the real screen.</p>
-    </div>
+    <!-- My twin AI will go here, between the work and the skills. -->
 
-    <div class="features">
+    <!-- ------------------------------------------------ skills -->
+    <section class="skills wrap" id="skills" aria-labelledby="skills-h">
+      <div class="head" data-in><p class="eyebrow">Tools I build with</p><h2 id="skills-h">Skills, <em>and where I used them</em></h2><p class="sub">Touch a skill to see the projects it was used in.</p></div>
+      <div class="skill-grid" id="skill-grid"></div>
+      <p class="skill-note" id="skill-note" aria-live="polite">Choose a skill.</p>
+    </section>
 
-      <!-- 01 TaskFlow -->
-      <article class="feature">
-        <div class="art rv" data-tilt>
-          <svg viewBox="0 0 400 340" role="img" aria-label="Drawing of a kanban board with a card moving across To do, Doing and Done columns">
-            <g class="sk" stroke-width="2">
-              <rect x="20" y="40" width="106" height="270" rx="4"/><rect x="138" y="40" width="106" height="270" rx="4"/><rect x="256" y="40" width="106" height="270" rx="4"/>
-            </g>
-            <text x="30" y="30" font-size="12" class="k">TO DO</text><text x="148" y="30" font-size="12" class="k">DOING</text><text x="266" y="30" font-size="12" class="k">DONE ✓</text>
-            <g class="pinkL">
-              <rect class="b" x="30" y="120" width="86" height="44" rx="3"/>
-              <rect class="b" x="148" y="58" width="86" height="56" rx="3"/>
-              <rect class="p" x="148" y="170" width="86" height="40" rx="3"/>
-              <rect class="b" x="266" y="140" width="86" height="40" rx="3"/>
-              <rect class="p" x="266" y="196" width="86" height="60" rx="3"/>
-              <rect class="y" x="30" y="180" width="86" height="34" rx="3"/>
-            </g>
-            <g class="hop">
-              <rect class="p" x="30" y="58" width="86" height="50" rx="3"/>
-              <rect class="pp" x="38" y="68" width="48" height="6"/><rect class="pp" x="38" y="80" width="62" height="6"/>
-              <circle class="k" cx="104" cy="96" r="6"/>
-            </g>
-            <g class="k" font-size="10"><text x="270" y="300">47 ENDPOINTS</text></g>
-          </svg>
-          <span class="caption">fig. 01 — the board, live</span>
-        </div>
-        <div class="txt">
-          <div class="meta"><span class="no">01</span><span class="tag star">Flagship · enterprise</span><span>Full-stack · 2026</span></div>
-          <h3 class="rv">TaskFlow</h3>
-          <p class="deck rv">A project &amp; team platform that behaves like enterprise software, because it is.</p>
-          <p class="body">Kanban, calendar, dashboards, reports, file sharing and real-time chat, all behind role-based access for Admins, Project Managers and Members.</p>
-          <ul class="wins">
-            <li><b>47 REST endpoints</b>, JWT auth, bcrypt and centralised RBAC</li>
-            <li>Socket.IO chat rooms, typing indicators and live board updates</li>
-            <li>AI insights: project health scoring, priority hints, workload balancing, LLM summaries</li>
-          </ul>
-          <div class="stack"><span>Angular 19</span><span>Angular Material</span><span>Express 5</span><span>MongoDB</span><span>Socket.IO</span><span>Chart.js</span><span>Claude API</span></div>
-          <div class="links"><a class="btn" href="https://github.com/sidxcodes/TaskFlow" target="_blank" rel="noopener">Code <span class="arr">↗</span></a></div>
-        </div>
-      </article>
-
-      <!-- 02 Beam Share -->
-      <article class="feature">
-        <div class="art rv" data-tilt>
-          <svg viewBox="0 0 400 340" role="img" aria-label="Drawing of a phone beaming files across to a laptop with no Wi-Fi router, each file stamped verified">
-            <g transform="translate(26 70)">
-              <rect class="sk" stroke-width="2" x="0" y="0" width="92" height="170" rx="14"/>
-              <rect class="b" x="10" y="22" width="72" height="104" rx="4"/>
-              <rect class="p" x="18" y="34" width="26" height="26"/><rect class="y" x="48" y="34" width="26" height="26"/>
-              <rect class="y" x="18" y="64" width="26" height="26"/><rect class="p" x="48" y="64" width="26" height="26"/>
-              <rect class="k" x="32" y="150" width="28" height="5" rx="2"/>
-            </g>
-            <g transform="translate(252 112)">
-              <rect class="sk" stroke-width="2" x="6" y="0" width="128" height="88" rx="6"/>
-              <rect class="p" x="16" y="10" width="108" height="68" rx="2"/>
-              <path class="sk" stroke-width="2" d="M0 96h140l-10 12H10z"/>
-              <text x="30" y="40" font-size="11" class="k">1,003 FILES</text>
-              <text x="30" y="58" font-size="11" class="k">0 ERRORS ✓</text>
-            </g>
-            <path class="sk" stroke-width="2" stroke-dasharray="6 7" fill="none" d="M120 150Q190 60 258 130"/>
-            <g class="fly"><rect class="p" x="0" y="0" width="16" height="20" rx="2"/><rect class="pp" x="3" y="5" width="10" height="3"/></g>
-            <g class="fly" style="animation-delay:-1.1s"><rect class="b" x="0" y="0" width="16" height="20" rx="2"/><rect class="pp" x="3" y="5" width="10" height="3"/></g>
-            <g class="fly" style="animation-delay:-2.2s"><rect class="y" x="0" y="0" width="16" height="20" rx="2"/><rect class="pp" x="3" y="5" width="10" height="3"/></g>
-            <g transform="translate(150 214)">
-              <path class="sk" stroke-width="2" fill="none" d="M0 14q30-24 60 0M10 22q20-14 40 0"/>
-              <circle class="k" cx="30" cy="30" r="4"/>
-              <path class="sk" stroke-width="3" d="M-4 -2L64 40"/>
-              <text x="-20" y="62" font-size="11" class="k">NO INTERNET · NO ROUTER</text>
-            </g>
-            <g class="pop"><circle class="y" cx="330" cy="62" r="32"/><text x="306" y="60" font-size="12" class="k">BLAKE3</text><text x="314" y="76" font-size="12" class="k">✓ ✓ ✓</text></g>
-          </svg>
-          <span class="caption">fig. 02 — every byte beamed and checked</span>
-        </div>
-        <div class="txt">
-          <div class="meta"><span class="no">02</span><span class="tag star">Cross-platform · offline</span><span>Flutter · 2026</span></div>
-          <h3 class="rv">Beam Share</h3>
-          <p class="deck rv">Fast file transfer between Android, iPhone and Windows, with no internet, no router and no compression.</p>
-          <p class="body">Pick files, folders, photos or videos, show a QR code, and they beam straight across: in any direction between Android, iPhone and Windows. The sender makes its own private Wi-Fi, so it works on a train or a mountain. Original photos keep their quality, dates and location, and every byte is verified before it counts as done.</p>
-          <ul class="wins">
-            <li>Own transfer protocol: <b>parallel TLS streams</b>, small files packed together, big files in 4–8 MB pieces</li>
-            <li><b>BLAKE3</b> on every piece and every file; only a damaged piece is re-sent, and a dropped connection resumes where it stopped</li>
-            <li>Tested with <b>1,003 files + 2.4 GB</b>, two forced disconnects: 0 errors · ~118 MB/s encrypted</li>
-            <li>Native code on each platform: Kotlin Wi-Fi Direct, Swift peer-to-peer Wi-Fi between iPhones, C++/WinRT hotspot on Windows</li>
-          </ul>
-          <div class="stack"><span>Flutter</span><span>Dart</span><span>Kotlin</span><span>Swift</span><span>C++/WinRT</span><span>TLS</span><span>BLAKE3</span><span>mDNS</span></div>
-          <div class="links"><a class="btn" href="https://github.com/sidxcodes/beam_share" target="_blank" rel="noopener">Code <span class="arr">↗</span></a></div>
-        </div>
-      </article>
-
-      <!-- 03 CrowdMate -->
-      <article class="feature">
-        <div class="art rv" data-tilt>
-          <svg viewBox="0 0 400 340" role="img" aria-label="Drawing of a QR code being scanned and a phone showing queue token A-042">
-            <g class="pinkL">
-              <g class="b">
-                <rect x="34" y="70" width="44" height="44"/><rect x="138" y="70" width="44" height="44"/><rect x="34" y="174" width="44" height="44"/>
-                <rect x="92" y="78" width="14" height="14"/><rect x="112" y="98" width="14" height="14"/><rect x="92" y="120" width="34" height="14"/>
-                <rect x="140" y="130" width="14" height="30"/><rect x="92" y="150" width="14" height="14"/><rect x="112" y="174" width="14" height="44"/>
-                <rect x="140" y="182" width="40" height="14"/><rect x="160" y="204" width="20" height="14"/><rect x="40" y="134" width="40" height="14"/>
-              </g>
-              <g class="pp"><rect x="44" y="80" width="24" height="24"/><rect x="148" y="80" width="24" height="24"/><rect x="44" y="184" width="24" height="24"/></g>
-              <g class="b"><rect x="51" y="87" width="10" height="10"/><rect x="155" y="87" width="10" height="10"/><rect x="51" y="191" width="10" height="10"/></g>
-            </g>
-            <g class="scan"><rect class="p" x="22" y="64" width="172" height="5"/></g>
-            <g transform="translate(232 40)">
-              <rect class="sk" stroke-width="2" x="0" y="0" width="140" height="262" rx="18"/>
-              <rect class="p" x="14" y="36" width="112" height="120" rx="6"/>
-              <text x="24" y="58" font-size="10" class="k">YOUR TOKEN</text>
-              <text x="22" y="112" font-size="38" class="k">A-042</text>
-              <text x="24" y="140" font-size="10" class="k">≈ 6 MIN · 3 AHEAD</text>
-              <g class="bob"><circle class="b" cx="34" cy="196" r="12"/><circle class="b" cx="66" cy="196" r="12" style="animation-delay:.3s"/><circle class="p" cx="98" cy="196" r="12"/></g>
-              <rect class="k" x="50" y="240" width="40" height="5" rx="2"/>
-            </g>
-          </svg>
-          <div class="shot"><img loading="lazy" src="https://raw.githubusercontent.com/sidxcodes/CrowdMate/HEAD/screenshots/home.png" alt="CrowdMate home screen"></div>
-          <button class="shot-toggle" type="button" aria-pressed="false">See it</button>
-          <span class="caption">fig. 03 — scan, wait, walk away</span>
-        </div>
-        <div class="txt">
-          <div class="meta"><span class="no">03</span><span class="tag">PWA · real-time</span><span>2026</span></div>
-          <h3 class="rv">CrowdMate</h3>
-          <p class="deck rv">One QR code for crowded places: virtual queues and lost-person safety tags.</p>
-          <p class="body">Scan a QR, get a live token, go get chai. If a child or elder gets separated, whoever finds them scans their tag and the family is alerted instantly, without either side seeing a phone number.</p>
-          <ul class="wins">
-            <li>TypeScript sync engine: offline outbox, idempotent ops, backoff with jitter, heartbeats</li>
-            <li>Works on dropping networks: service worker, IndexedDB, ETag caching</li>
-            <li><b>69 automated tests</b> (Vitest + Playwright) including WCAG 2.2 AA scans</li>
-          </ul>
-          <div class="stack"><span>React</span><span>TypeScript</span><span>Node.js</span><span>WebSocket</span><span>IndexedDB</span><span>Vitest</span><span>Playwright</span></div>
-          <div class="links"><a class="btn" href="https://github.com/sidxcodes/CrowdMate" target="_blank" rel="noopener">Code <span class="arr">↗</span></a></div>
-        </div>
-      </article>
-
-      <!-- 04 Paroh -->
-      <article class="feature">
-        <div class="art rv" data-tilt>
-          <svg viewBox="0 0 400 340" role="img" aria-label="Drawing of a line-art digital twin surrounded by stars, asking what if">
-            <g class="pinkL">
-              <circle class="b" cx="170" cy="180" r="92"/>
-            </g>
-            <path class="sk" stroke-width="3" stroke-linecap="round" d="M150 110c-30 4-48 32-44 62 3 22 14 34 14 50 0 14-8 22-8 36M150 110c34-6 62 18 64 50 1 14-6 22-2 30l12 18c3 5-1 9-6 9h-10c0 10 2 22-8 26-8 4-20 0-30 2"/>
-            <circle class="k" cx="182" cy="160" r="4"/>
-            <g class="p">
-              <path class="tw" d="M60 80l5 12 13 1-10 8 4 13-12-7-11 7 4-13-10-8 13-1z"/>
-              <path class="tw" style="animation-delay:.6s" d="M300 230l4 9 10 1-8 6 3 10-9-5-9 5 3-10-8-6 10-1z"/>
-              <path class="tw" style="animation-delay:1.2s" d="M80 260l3 7 8 1-6 5 2 8-7-4-7 4 2-8-6-5 8-1z"/>
-              <path class="tw" style="animation-delay:1.8s" d="M250 70l3 7 8 1-6 5 2 8-7-4-7 4 2-8-6-5 8-1z"/>
-            </g>
-            <g transform="translate(236 104)">
-              <path class="y" d="M0 0h130v58H34l-18 16 4-16H0z"/>
-              <path class="sk" stroke-width="2" d="M0 0h130v58H34l-18 16 4-16H0z"/>
-              <text x="14" y="26" font-size="13" class="k">what if I</text><text x="14" y="44" font-size="13" class="k">study 2h more?</text>
-            </g>
-          </svg>
-          <span class="caption">fig. 04 — one star per fact you approve</span>
-        </div>
-        <div class="txt">
-          <div class="meta"><span class="no">04</span><span class="tag">Hackathon · AI</span><span>Front-end lead · team of 4</span></div>
-          <h3 class="rv">Paroh</h3>
-          <p class="deck rv">A privacy-first digital twin that learns a student only from what they approve.</p>
-          <p class="body">Built from scratch at GATEWAYS 2026. The twin asks questions out loud, turns answers into candidate facts behind a consent gate, simulates "what if" choices with real numbers and speaks its advice. I owned the front end: the living line-art twin, the visual data stories and the voice UI.</p>
-          <ul class="wins">
-            <li>Consent-first loop: every fact is approved before the twin learns it</li>
-            <li>Animated twin that mouths speech, plus heatmaps, fidelity and what-if views</li>
-          </ul>
-          <div class="stack"><span>TypeScript</span><span>React</span><span>Voice UI</span><span>LLM</span><span>Vercel</span></div>
-          <div class="links">
-            <a class="btn pink" href="https://paroh-twin.vercel.app" target="_blank" rel="noopener">Live demo <span class="arr">↗</span></a>
-            <a class="btn" href="https://github.com/sidxcodes/paroh-twin" target="_blank" rel="noopener">Code <span class="arr">↗</span></a>
-          </div>
-        </div>
-      </article>
-
-      <!-- 05 PixelStore -->
-      <article class="feature">
-        <div class="art rv" data-tilt>
-          <svg viewBox="0 0 400 340" role="img" aria-label="Drawing of tilted game posters, a controller and a sale sticker">
-            <g class="pinkL">
-              <rect class="b" x="40" y="40" width="110" height="150" transform="rotate(-8 95 115)"/>
-              <rect class="p" x="140" y="30" width="110" height="150" transform="rotate(5 195 105)"/>
-              <rect class="b" x="240" y="50" width="110" height="150" transform="rotate(-3 295 125)"/>
-            </g>
-            <g class="pp" opacity=".9"><rect x="60" y="150" width="60" height="8" transform="rotate(-8 95 115)"/><rect x="160" y="140" width="60" height="8" transform="rotate(5 195 105)"/><rect x="260" y="160" width="60" height="8" transform="rotate(-3 295 125)"/></g>
-            <g class="bob">
-              <path class="k" d="M118 228c-26 0-44 22-44 48 0 18 14 26 26 18l26-20h148l26 20c12 8 26 0 26-18 0-26-18-48-44-48z"/>
-              <g class="pp"><rect x="104" y="246" width="30" height="9"/><rect x="114" y="236" width="9" height="30"/><circle cx="270" cy="246" r="6"/><circle cx="288" cy="262" r="6"/></g>
-            </g>
-            <g class="pop"><circle class="y" cx="330" cy="50" r="34"/><text x="308" y="57" font-size="18" class="k">−40%</text></g>
-          </svg>
-          <div class="shot"><img loading="lazy" src="https://raw.githubusercontent.com/sidxcodes/PixelStore/HEAD/screenshots/home1.png" alt="PixelStore home page with poster wall"></div>
-          <button class="shot-toggle" type="button" aria-pressed="false">See it</button>
-          <span class="caption">fig. 05 — the poster wall</span>
-        </div>
-        <div class="txt">
-          <div class="meta"><span class="no">05</span><span class="tag">MERN · e-commerce</span><span>2026</span></div>
-          <h3 class="rv">PixelStore</h3>
-          <p class="deck rv">A gaming store with a street-poster arcade look and a backend that can't be fooled.</p>
-          <p class="body">Store, cart, checkout, order tracking, wishlist, reviews and a full admin dashboard. Every screen is animated, every price is checked on the server.</p>
-          <ul class="wins">
-            <li>Server-side pricing and <b>atomic stock reservation</b>: no overselling the last unit</li>
-            <li>Mouse-reactive poster wall, 3D-tilt cards, instant search on <span class="mono">/</span></li>
-            <li>Admin: revenue chart, top sellers, order status flow, one-click 67-item catalogue</li>
-          </ul>
-          <div class="stack"><span>React</span><span>Node.js</span><span>Express</span><span>MongoDB</span><span>JWT</span><span>Framer Motion</span></div>
-          <div class="links"><a class="btn" href="https://github.com/sidxcodes/PixelStore" target="_blank" rel="noopener">Code <span class="arr">↗</span></a></div>
-        </div>
-      </article>
-
-      <!-- 06 Qualify Milk -->
-      <article class="feature">
-        <div class="art rv" data-tilt>
-          <svg viewBox="0 0 400 340" role="img" aria-label="Drawing of a glass filling with milk next to model confidence bars">
-            <defs><clipPath id="glass"><path d="M70 60h120l-14 230H84z"/></clipPath></defs>
-            <g clip-path="url(#glass)">
-              <g class="fill">
-                <g class="wave"><path class="b" d="M0 140q20-12 40 0t40 0 40 0 40 0 40 0 40 0 40 0 40 0V340H0z"/></g>
-                <g class="wave" style="animation-duration:3.4s"><path class="p" d="M0 150q20 10 40 0t40 0 40 0 40 0 40 0 40 0 40 0 40 0V340H0z" opacity=".75"/></g>
-              </g>
-            </g>
-            <path class="sk" stroke-width="3" d="M70 60h120l-14 230H84z"/>
-            <g transform="translate(222 92)" font-size="11">
-              <text class="k" y="0">HIGH</text><rect class="sk" stroke-width="1.5" x="0" y="8" width="140" height="18"/><rect class="p" x="0" y="8" width="121" height="18"/>
-              <text class="k" y="52">MEDIUM</text><rect class="sk" stroke-width="1.5" x="0" y="60" width="140" height="18"/><rect class="b" x="0" y="60" width="14" height="18"/>
-              <text class="k" y="104">LOW</text><rect class="sk" stroke-width="1.5" x="0" y="112" width="140" height="18"/><rect class="b" x="0" y="112" width="5" height="18"/>
-              <text class="k" y="160" font-size="10">pH 6.6 · 38°C · fat ✓</text>
-              <text class="k" y="180" font-size="10">unseen-data acc. 88%</text>
-            </g>
-          </svg>
-          <div class="shot"><img loading="lazy" src="https://raw.githubusercontent.com/sidxcodes/Qualify-Milk/HEAD/screenshots/home1.png" alt="Qualify Milk analyser home screen"></div>
-          <button class="shot-toggle" type="button" aria-pressed="false">See it</button>
-          <span class="caption">fig. 06 — the glass fills with the grade</span>
-        </div>
-        <div class="txt">
-          <div class="meta"><span class="no">06</span><span class="tag">Machine learning</span><span>2026</span></div>
-          <h3 class="rv">Qualify Milk</h3>
-          <p class="deck rv">Predicts milk quality from seven lab readings, and refuses to fake its accuracy.</p>
-          <p class="body">Move the sliders and the grade updates live with confidence and plain-language notes. The interesting part: 976 of the 1,059 rows were exact duplicates, so a normal split scored a fake 100%.</p>
-          <ul class="wins">
-            <li>Compared <b>10 models</b> three ways, including grouped CV on truly unseen samples</li>
-            <li>Honest best: ~88% on unseen data, instead of a leaky 100%</li>
-            <li>Flask app with accounts, saved history, confusion matrix and feature importance</li>
-          </ul>
-          <div class="stack"><span>Python</span><span>scikit-learn</span><span>pandas</span><span>Flask</span><span>SQLAlchemy</span></div>
-          <div class="links"><a class="btn" href="https://github.com/sidxcodes/Qualify-Milk" target="_blank" rel="noopener">Code <span class="arr">↗</span></a></div>
-        </div>
-      </article>
-
-      <!-- 07 HabitTracker -->
-      <article class="feature">
-        <div class="art rv" data-tilt>
-          <svg viewBox="0 0 400 340" role="img" aria-label="Drawing of a phone with a progress ring and a streak calendar">
-            <g transform="translate(40 34)">
-              <rect class="sk" stroke-width="2" x="0" y="0" width="150" height="272" rx="20"/>
-              <circle class="sb" stroke-width="14" cx="75" cy="100" r="44" opacity=".25"/>
-              <circle class="sp" stroke-width="14" cx="75" cy="100" r="44" stroke-dasharray="276" stroke-dashoffset="70" transform="rotate(-90 75 100)" stroke-linecap="round"/>
-              <text x="54" y="106" font-size="18" class="k">75%</text>
-              <rect class="b" x="18" y="170" width="114" height="24" rx="12"/><rect class="p" x="18" y="204" width="114" height="24" rx="12"/>
-              <text x="30" y="186" font-size="10" class="pp">✓ 20 MIN WALK</text><text x="30" y="220" font-size="10" class="k">○ READ 10 PAGES</text>
-            </g>
-            <g transform="translate(222 60)" id="streakGrid"></g>
-            <text x="222" y="290" font-size="13" class="k">21-DAY STREAK</text>
-          </svg>
-          <div class="shot"><img loading="lazy" src="https://raw.githubusercontent.com/sidxcodes/HabitTracker/HEAD/screenshots/dashboard.png" alt="HabitTracker dashboard on Android"></div>
-          <button class="shot-toggle" type="button" aria-pressed="false">See it</button>
-          <span class="caption">fig. 07 — don't break the chain</span>
-        </div>
-        <div class="txt">
-          <div class="meta"><span class="no">07</span><span class="tag">Native Android</span><span>MCA mini project · with Megha Raykar</span></div>
-          <h3 class="rv">Habit Tracker</h3>
-          <p class="deck rv">"Digital Sanctuary": a calm habit app with streaks, progress and a mood journal.</p>
-          <p class="body">Daily focus ring, one-tap completion, current and longest streaks, weekly overview and a journal with moods, wrapped in soft-blue Material 3 with dark mode.</p>
-          <ul class="wins">
-            <li>MVVM with ViewModels, repositories, Coroutines and Flow</li>
-            <li>Room database, DataStore preferences, onboarding and auth flow</li>
-          </ul>
-          <div class="stack"><span>Kotlin</span><span>Jetpack Compose</span><span>Material 3</span><span>Room</span><span>MVVM</span></div>
-          <div class="links"><a class="btn" href="https://github.com/sidxcodes/HabitTracker" target="_blank" rel="noopener">Code <span class="arr">↗</span></a></div>
-        </div>
-      </article>
-
-      <!-- 08 TermGuard -->
-      <article class="feature">
-        <div class="art rv" data-tilt>
-          <svg viewBox="0 0 400 340" role="img" aria-label="Drawing of a stamp-paper agreement with risky lines highlighted, a magnifier on one quote, and a stamp saying ask before you sign">
-            <g transform="rotate(-3 150 170)">
-              <rect class="pp" x="40" y="28" width="216" height="288"/>
-              <rect class="sk" stroke-width="2" x="40" y="28" width="216" height="288"/>
-              <path class="sb" stroke-width="1.5" d="M48 44q9-8 18 0t18 0 18 0 18 0 18 0 18 0 18 0 18 0 18 0 18 0 18 0 18 0M48 52q9 8 18 0t18 0 18 0 18 0 18 0 18 0 18 0 18 0 18 0 18 0 18 0 18 0"/>
-              <text x="60" y="80" font-size="11" class="k">RENTAL AGREEMENT</text>
-              <g class="k" opacity=".55">
-                <rect x="60" y="98" width="176" height="4"/><rect x="60" y="110" width="150" height="4"/>
-                <rect x="60" y="132" width="176" height="4"/><rect x="60" y="144" width="168" height="4"/><rect x="60" y="156" width="120" height="4"/>
-                <rect x="60" y="178" width="176" height="4"/><rect x="60" y="190" width="160" height="4"/>
-                <rect x="60" y="212" width="176" height="4"/><rect x="60" y="224" width="140" height="4"/><rect x="60" y="236" width="170" height="4"/>
-                <rect x="60" y="258" width="176" height="4"/><rect x="60" y="270" width="110" height="4"/>
-              </g>
-              <rect class="p hlsweep" x="56" y="128" width="184" height="32"/>
-              <rect class="y hlsweep" style="animation-delay:.7s" x="56" y="208" width="184" height="20"/>
-              <rect class="b hlsweep" style="animation-delay:1.4s" x="56" y="254" width="120" height="20" opacity=".55"/>
-            </g>
-            <g class="bob">
-              <circle class="pp" cx="300" cy="150" r="54"/>
-              <circle class="sk" stroke-width="3" cx="300" cy="150" r="54"/>
-              <path class="sk" stroke-width="8" stroke-linecap="round" d="M338 190l30 30"/>
-              <text x="262" y="138" font-size="10" class="k">“may forfeit</text>
-              <text x="262" y="154" font-size="10" class="k">the deposit at</text>
-              <text x="262" y="170" font-size="10" class="k">his discretion”</text>
-            </g>
-            <g class="pop">
-              <g transform="rotate(-10 318 64)">
-                <rect class="p" x="252" y="40" width="132" height="48" rx="4" opacity=".9"/>
-                <rect class="sk" stroke-width="1.5" x="258" y="46" width="120" height="36" rx="2"/>
-                <text x="268" y="62" font-size="11" class="k">ASK BEFORE</text><text x="268" y="76" font-size="11" class="k">YOU SIGN</text>
-              </g>
-            </g>
-            <text x="246" y="300" font-size="11" class="k">0 UNCITED CLAIMS</text>
-          </svg>
-          <div class="shot"><img loading="lazy" src="https://raw.githubusercontent.com/sidxcodes/TERMGUARD/HEAD/docs/screenshots/results.png" alt="TermGuard results: highlighted rental agreement next to explained findings"></div>
-          <button class="shot-toggle" type="button" aria-pressed="false">See it</button>
-          <span class="caption">fig. 08 — every point quotes the page</span>
-        </div>
-        <div class="txt">
-          <div class="meta"><span class="no">08</span><span class="tag star">AI · document analysis</span><span>Python + React · 2026</span></div>
-          <h3 class="rv">TermGuard</h3>
-          <p class="deck rv">Reads your rent agreement or offer letter and marks the lines to question before you sign.</p>
-          <p class="body">Upload a PDF, even a phone scan. TermGuard splits it into clauses, checks each one against a written red-flag checklist, explains it in plain English, Hindi or Kannada, and lists what a fair agreement should say but yours doesn't. Click a finding and the exact line lights up on the page. It gives information, not legal advice.</p>
-          <ul class="wins">
-            <li><b>Quote check</b>: a finding is only shown if its quote is really in your document, so the AI can't make clauses up</li>
-            <li><b>98% precision, 89% recall</b> on 88 hand-labelled clauses, 0 uncited findings, failure cases documented</li>
-            <li>Private by default: names, Aadhaar, PAN and phones hidden before any AI call; files delete themselves after an hour</li>
-          </ul>
-          <div class="stack"><span>FastAPI</span><span>PyMuPDF</span><span>Tesseract OCR</span><span>React</span><span>PDF.js</span><span>LLM</span><span>pytest</span></div>
-          <div class="links"><a class="btn" href="https://github.com/sidxcodes/TERMGUARD" target="_blank" rel="noopener">Code <span class="arr">↗</span></a></div>
-        </div>
-      </article>
-
-      <!-- 09 BlackBox -->
-      <article class="feature">
-        <div class="art rv" data-tilt>
-          <svg viewBox="0 0 400 340" role="img" aria-label="Drawing of an incident timeline: an error spike, lanes for deploys, alerts, logs and chat, a playhead, and 34,033 log lines squeezed to 23 items">
-            <g transform="translate(30 40)">
-              <path class="sk" stroke-width="1.5" d="M0 70h330"/>
-              <polyline class="sb" stroke-width="3" points="0,66 40,65 80,67 120,64 150,62 165,20 185,14 205,22 225,18 240,58 260,64 300,65 330,66"/>
-              <polyline class="sp" stroke-width="3" points="0,68 120,67 160,40 190,34 220,38 238,62 330,68"/>
-              <text x="0" y="-12" font-size="10" class="k">ERROR RATE / MIN</text>
-            </g>
-            <g class="sk" stroke-width="1.2" opacity=".6"><path d="M30 150h340M30 190h340M30 230h340M30 270h340"/></g>
-            <g font-size="9" class="k"><text x="30" y="144">DEPLOYS</text><text x="30" y="184">ALERTS</text><text x="30" y="224">LOGS</text><text x="30" y="264">CHAT</text></g>
-            <g class="pinkL">
-              <rect class="p" x="176" y="136" width="56" height="18" rx="2"/>
-              <rect class="b" x="96" y="138" width="38" height="14" rx="2" opacity=".6"/>
-              <rect class="b" x="208" y="176" width="70" height="18" rx="2"/>
-              <rect class="y" x="196" y="214" width="96" height="16"/>
-              <rect class="p" x="200" y="218" width="76" height="8" opacity=".7"/>
-              <circle class="b" cx="226" cy="268" r="6"/><circle class="b" cx="250" cy="268" r="6"/><circle class="p" cx="282" cy="268" r="6"/>
-            </g>
-            <text x="180" y="149" font-size="9" class="k">v1.8.0</text>
-            <path class="sk" stroke-width="1.5" d="M204 136V126h52"/><text x="260" y="130" font-size="10" class="k">TRIGGER? 0.7 MIN</text>
-            <g class="playhead"><rect class="k" x="40" y="96" width="2" height="190"/><path class="k" d="M35 96h12l-6 8z"/></g>
-            <g class="pop"><circle class="y" cx="334" cy="300" r="30"/><text x="310" y="298" font-size="10" class="k">34,033</text><text x="316" y="312" font-size="10" class="k">→ 23</text></g>
-          </svg>
-          <div class="shot"><img loading="lazy" src="https://raw.githubusercontent.com/sidxcodes/BLACKBOX/HEAD/docs/screenshots/timeline.png" alt="BlackBox incident page with readouts, error chart, timeline lanes and trigger candidates"></div>
-          <button class="shot-toggle" type="button" aria-pressed="false">See it</button>
-          <span class="caption">fig. 09 — the outage, minute by minute</span>
-        </div>
-        <div class="txt">
-          <div class="meta"><span class="no">09</span><span class="tag star">SRE · incident tooling</span><span>Python + React · 2026</span></div>
-          <h3 class="rv">BlackBox</h3>
-          <p class="deck rv">A flight recorder for outages: what broke, in what order, and the change that probably did it.</p>
-          <p class="body">BlackBox pulls in logs, Alertmanager alerts, deploys and Slack chat, squeezes tens of thousands of log lines into the moments that matter, ranks the changes that might have caused the outage, and drafts a blameless postmortem where every sentence links to its evidence. A built-in chaos lab breaks a demo shop on purpose so every incident has a known answer.</p>
-          <ul class="wins">
-            <li><b>34,033 log lines → 23 timeline items</b> with Drain template mining and z-score spike detection</li>
-            <li>Found the real trigger first in <b>49 of 50</b> injected incidents, each hiding two decoy deploys</li>
-            <li>Postmortem sentences cite event ids that are checked to exist: <b>100% evidence-linked</b></li>
-          </ul>
-          <div class="stack"><span>FastAPI</span><span>SQLite</span><span>Drain3</span><span>React</span><span>vis-timeline</span><span>Alertmanager</span><span>pytest</span></div>
-          <div class="links"><a class="btn" href="https://github.com/sidxcodes/BLACKBOX" target="_blank" rel="noopener">Code <span class="arr">↗</span></a></div>
-        </div>
-      </article>
-
-      <!-- 10 Humanize AI -->
-      <article class="feature">
-        <div class="art rv" data-tilt>
-          <svg viewBox="0 0 400 340" role="img" aria-label="Drawing of a draft page where stiff phrases are struck out and rewritten in blue pencil, with a note card offering use rewrite or keep original">
-            <g transform="rotate(2 150 170)">
-              <rect class="pp" x="34" y="30" width="230" height="282"/>
-              <rect class="sk" stroke-width="2" x="34" y="30" width="230" height="282"/>
-              <text x="52" y="62" font-size="11" class="k">DRAFT · PARA 1</text>
-              <text x="52" y="94" font-size="13" class="k">In today's world,</text>
-              <path class="sk" stroke-width="2" d="M50 90h128"/>
-              <rect class="b hlsweep" x="48" y="101" width="60" height="18"/>
-              <text x="52" y="115" font-size="13" class="k">Today,</text>
-              <text x="52" y="148" font-size="13" class="k">AI plays a crucial</text>
-              <path class="sk" stroke-width="2" d="M74 144h112"/>
-              <rect class="b hlsweep" style="animation-delay:.7s" x="48" y="155" width="98" height="18"/>
-              <text x="52" y="169" font-size="13" class="k">AI shapes</text>
-              <text x="52" y="202" font-size="13" class="k">Moreover, students</text>
-              <path class="sk" stroke-width="2" d="M50 198h72"/>
-              <text x="52" y="222" font-size="13" class="k">delve into topics</text>
-              <path class="sk" stroke-width="2" d="M50 218h46"/>
-              <rect class="b hlsweep" style="animation-delay:1.4s" x="48" y="229" width="132" height="18"/>
-              <text x="52" y="243" font-size="13" class="k">dig into topics</text>
-              <g class="k" opacity=".45"><rect x="52" y="262" width="190" height="4"/><rect x="52" y="276" width="150" height="4"/><rect x="52" y="290" width="170" height="4"/></g>
-            </g>
-            <g class="bob">
-              <rect class="pp" x="236" y="132" width="146" height="108" rx="8"/>
-              <rect class="sk" stroke-width="2" x="236" y="132" width="146" height="108" rx="8"/>
-              <rect class="b" x="236" y="132" width="6" height="108"/>
-              <text x="252" y="156" font-size="10" class="k">WHY IT CHANGED</text>
-              <text x="252" y="174" font-size="10" class="k">cut a stock phrase</text>
-              <rect class="b" x="252" y="188" width="58" height="22" rx="4"/>
-              <text x="258" y="203" font-size="9" class="k">USE IT</text>
-              <rect class="sk" stroke-width="1.5" x="316" y="188" width="56" height="22" rx="4"/>
-              <text x="322" y="203" font-size="9" class="k">KEEP MINE</text>
-            </g>
-            <g transform="translate(296 300) rotate(-24)">
-              <path class="p" d="M0 -8h56l14 8-14 8H0z"/>
-              <path class="sk" stroke-width="2" d="M0 -8h56l14 8-14 8H0zM56 -8v16"/>
-            </g>
-            <g class="pop"><circle class="y" cx="330" cy="64" r="34"/><text x="311" y="62" font-size="13" class="k">10</text><text x="306" y="78" font-size="10" class="k">modes</text></g>
-          </svg>
-          <div class="shot"><img loading="lazy" src="https://raw.githubusercontent.com/sidxcodes/HUMANIZE-AI/HEAD/docs/screenshots/paraphraser.png" alt="Humanize AI paraphraser: draft on the left, rewrite on the right with changed sentences marked and a note explaining one change"></div>
-          <button class="shot-toggle" type="button" aria-pressed="false">See it</button>
-          <span class="caption">fig. 10 — every change shows its reason</span>
-        </div>
-        <div class="txt">
-          <div class="meta"><span class="no">10</span><span class="tag">AI · writing tools</span><span>MERN + Gemini · 2026</span></div>
-          <h3 class="rv">Humanize AI</h3>
-          <p class="deck rv">A free QuillBot-style writing suite that rewrites sentence by sentence and tells you why.</p>
-          <p class="body">Paste a stiff or AI-sounding draft and pick one of ten modes, from Natural and Academic to Shorten and Custom. Each changed sentence is marked; click it to see the reason and keep your original if you prefer it. Also a grammar checker, a summarizer, a "My voice" mode that copies your own style, and a Word rewriter with change requests and version history.</p>
-          <ul class="wins">
-            <li>Edits the <b>.docx itself</b>, not a text copy: headings, lists, tables and the references section stay untouched</li>
-            <li>Change requests like "make the Methodology more formal" only touch that section, and every version is kept</li>
-            <li>Free where QuillBot's free plan stops: <b>1,500 words vs 125</b>, 10 modes vs 2, compare modes side by side</li>
-          </ul>
-          <div class="stack"><span>React</span><span>Node.js</span><span>Express</span><span>MongoDB</span><span>Gemini API</span><span>JSZip</span></div>
-          <div class="links"><a class="btn" href="https://github.com/sidxcodes/HUMANIZE-AI" target="_blank" rel="noopener">Code <span class="arr">↗</span></a></div>
-        </div>
-      </article>
-
-      <!-- 11 PotSpot -->
-      <article class="feature">
-        <div class="art rv" data-tilt>
-          <svg viewBox="0 0 400 340" role="img" aria-label="Drawing of a dashcam frame where a pothole on the road is boxed and tracked, next to a map card where a rider moves along a route dotted with potholes, and a highway milestone reading one dot per hole">
-            <g transform="rotate(-3 135 110)">
-              <rect class="pp" x="28" y="30" width="216" height="154" rx="6"/>
-              <path class="b" d="M36 176L124 92h24l88 84z"/>
-              <path class="sk" stroke-width="2" d="M36 92h200"/>
-              <path class="sk" stroke-width="2" stroke-dasharray="8 8" d="M136 94v80"/>
-              <ellipse class="p" cx="108" cy="150" rx="26" ry="8"/>
-              <rect class="sk" stroke-width="2" x="76" y="134" width="64" height="30"/>
-              <rect class="k" x="76" y="120" width="56" height="14"/>
-              <text x="80" y="131" font-size="9" fill="var(--paper)">#7 ×14</text>
-              <circle class="p blink" cx="48" cy="48" r="5"/>
-              <text x="58" y="52" font-size="10" class="k">REC 15 fps</text>
-              <rect class="sk" stroke-width="2.5" x="28" y="30" width="216" height="154" rx="6"/>
-            </g>
-            <g transform="rotate(2 278 244)">
-              <rect class="pp" x="176" y="172" width="204" height="144" rx="4"/>
-              <rect class="sk" stroke-width="2" x="176" y="172" width="204" height="144" rx="4"/>
-              <g class="k" opacity=".18"><rect x="176" y="214" width="204" height="2"/><rect x="250" y="172" width="2" height="144"/><rect x="176" y="268" width="204" height="2"/><rect x="326" y="172" width="2" height="144"/></g>
-              <path class="sb" stroke-width="6" stroke-linecap="round" d="M196 296C232 286 236 238 274 232S334 248 362 190"/>
-              <circle class="p" cx="218" cy="286" r="6"/>
-              <circle class="p" cx="252" cy="246" r="9"/>
-              <circle class="y" cx="296" cy="234" r="6"/>
-              <circle class="p" cx="340" cy="222" r="7"/>
-              <text x="262" y="262" font-size="10" class="k">seen ×2</text>
-              <g class="ride"><circle class="pp" r="7"/><circle class="sk" stroke-width="2.5" r="7"/></g>
-            </g>
-            <g class="pop">
-              <path class="pp" d="M300 112V62a28 28 0 0 1 56 0v50z"/>
-              <path class="y" d="M300 62a28 28 0 0 1 56 0z"/>
-              <path class="sk" stroke-width="2.5" d="M300 112V62a28 28 0 0 1 56 0v50zM300 62h56"/>
-              <text x="316" y="91" font-size="17" class="k">1×</text>
-              <text x="306" y="105" font-size="9" class="k">per hole</text>
-            </g>
-          </svg>
-          <div class="shot"><img loading="lazy" src="https://raw.githubusercontent.com/sidxcodes/POTSPOT/HEAD/docs/screenshots/map.png" alt="PotSpot map: potholes coloured by severity along a ride, milestone summary cards and a pothole photo panel"></div>
-          <button class="shot-toggle" type="button" aria-pressed="false">See it</button>
-          <span class="caption">fig. 11 — one pothole, one dot, however many frames</span>
-        </div>
-        <div class="txt">
-          <div class="meta"><span class="no">11</span><span class="tag">AI · computer vision</span><span>YOLO11 + FastAPI + React · 2026</span></div>
-          <h3 class="rv">PotSpot</h3>
-          <p class="deck rv">Ride with a phone on the handlebar, get back a map of every pothole on the road.</p>
-          <p class="body">A fine-tuned YOLO11 model finds potholes in dashcam video, ByteTrack follows each one across frames so it is counted once, and the GPS track from the same ride puts it on the map with a size estimate and a blurred photo. Repeat rides merge into "seen 3×", and a PDF groups the worst potholes by road for the city corporation.</p>
-          <ul class="wins">
-            <li>Fine-tuned YOLO11n reaches <b>0.62 mAP50</b> on held-out test photos, 0.86 recall on close potholes</li>
-            <li>Tracking turns <b>1,238 raw detections into 22 map dots</b> with zero double counts on a ride with known answers</li>
-            <li>Caught that <b>57% of the dataset had near-twin photos</b> and split by twin group so the test score is honest</li>
-          </ul>
-          <div class="stack"><span>Python</span><span>YOLO11</span><span>ByteTrack</span><span>OpenCV</span><span>FastAPI</span><span>React</span><span>Leaflet</span></div>
-          <div class="links"><a class="btn" href="https://github.com/sidxcodes/POTSPOT" target="_blank" rel="noopener">Code <span class="arr">↗</span></a><a class="btn" href="https://sidxcodes.github.io/POTSPOT/" target="_blank" rel="noopener">Live demo <span class="arr">↗</span></a></div>
-        </div>
-      </article>
-
-      <!-- 12 Tokenomy -->
-      <article class="feature">
-        <div class="art rv" data-tilt>
-          <svg viewBox="0 0 400 340" role="img" aria-label="Drawing of chat requests passing through a gateway with three lanes: an exact cache and a smart cache that answer for zero dollars, and a router that sends easy questions to a small model and hard ones to a big model, next to a receipt">
-            <g transform="rotate(-3 64 140)">
-              <rect class="pp" x="18" y="52" width="94" height="44" rx="10"/><rect class="sk" stroke-width="2.5" x="18" y="52" width="94" height="44" rx="10"/>
-              <rect class="k" x="30" y="66" width="62" height="5" rx="2"/><rect class="k" x="30" y="78" width="40" height="5" rx="2"/>
-              <rect class="pp" x="18" y="124" width="94" height="44" rx="10"/><rect class="sk" stroke-width="2.5" x="18" y="124" width="94" height="44" rx="10"/>
-              <rect class="k" x="30" y="138" width="56" height="5" rx="2"/><rect class="k" x="30" y="150" width="46" height="5" rx="2"/>
-              <rect class="pp" x="18" y="196" width="94" height="44" rx="10"/><rect class="sk" stroke-width="2.5" x="18" y="196" width="94" height="44" rx="10"/>
-              <rect class="p" x="30" y="210" width="68" height="5" rx="2"/><rect class="k" x="30" y="222" width="30" height="5" rx="2"/>
-            </g>
-            <path class="sk" stroke-width="2.5" stroke-dasharray="6 6" d="M114 72H150M114 146H150M114 218H150"/>
-            <rect class="b" x="150" y="34" width="100" height="250" rx="10"/>
-            <path class="sk" stroke-width="2.5" d="M150 120H250M150 190H250"/>
-            <rect class="sk" stroke-width="3" x="150" y="34" width="100" height="250" rx="10"/>
-            <text x="166" y="82" font-size="13" fill="var(--paper)">= exact</text>
-            <text x="166" y="160" font-size="13" fill="var(--paper)">≈ smart</text>
-            <text x="166" y="234" font-size="13" fill="var(--paper)">route ↕</text>
-            <path class="sk" stroke-width="2.5" d="M250 76H282M250 154H282M250 222L282 214M250 238L332 254"/>
-            <g class="bob"><circle class="y" cx="302" cy="76" r="19"/><circle class="sk" stroke-width="2.5" cx="302" cy="76" r="19"/><text x="291" y="81" font-size="13" class="k">$0</text></g>
-            <circle class="y" cx="302" cy="154" r="19"/><circle class="sk" stroke-width="2.5" cx="302" cy="154" r="19"/><text x="291" y="159" font-size="13" class="k">$0</text>
-            <rect class="p" x="282" y="200" width="42" height="26" rx="4"/><rect class="sk" stroke-width="2.5" x="282" y="200" width="42" height="26" rx="4"/>
-            <text x="292" y="218" font-size="11" class="k">4b</text>
-            <rect class="p" x="332" y="234" width="56" height="40" rx="4"/><rect class="sk" stroke-width="2.5" x="332" y="234" width="56" height="40" rx="4"/>
-            <text x="345" y="259" font-size="12" class="k">12b</text>
-            <circle class="pp flow" r="6"/><circle class="sk flow" stroke-width="2.5" r="6"/>
-            <g class="pop">
-              <g transform="rotate(4 92 300)">
-                <rect class="pp" x="34" y="268" width="118" height="58" rx="3"/><rect class="sk" stroke-width="2.5" x="34" y="268" width="118" height="58" rx="3"/>
-                <rect class="y hlsweep" x="44" y="300" width="92" height="14"/>
-                <text x="46" y="288" font-size="10" class="k">repeat question</text>
-                <text x="48" y="311" font-size="11" class="k">cost: $0.00</text>
-              </g>
-            </g>
-          </svg>
-          <span class="caption">fig. 12 — pay once for the same question</span>
-        </div>
-        <div class="txt">
-          <div class="meta"><span class="no">12</span><span class="tag">AI · infrastructure</span><span>FastAPI + scikit-learn + React · 2026</span></div>
-          <h3 class="rv">Tokenomy</h3>
-          <p class="deck rv">A gateway that cuts a company's AI bill without touching its app.</p>
-          <p class="body">Tokenomy sits between an app and its language models and speaks the OpenAI API, so switching to it is a one-line change. Repeated questions come back from a cache for free, reworded ones from a smart cache that compares meaning, and easy questions go to a small cheap model while hard ones go to a strong one. A dashboard shows spend, savings and every request.</p>
-          <ul class="wins">
-            <li>Router picks the cheap or strong model with <b>96% accuracy</b> on held-out prompts</li>
-            <li>Caught a trap: "to Delhi from Mumbai" and "from Delhi to Mumbai" score <b>0.992 similar</b>; a key-facts guard cut wrong cache hits from <b>2 in 8 to 0</b></li>
-            <li>Works with the standard openai SDK, including streaming, with <b>25 offline tests</b> and CI that builds the Docker image</li>
-          </ul>
-          <div class="stack"><span>Python</span><span>FastAPI</span><span>Ollama</span><span>scikit-learn</span><span>SQLite</span><span>React</span><span>Docker</span></div>
-          <div class="links"><a class="btn" href="https://github.com/sidxcodes/TOKENOMY" target="_blank" rel="noopener">Code <span class="arr">↗</span></a></div>
-        </div>
-      </article>
-
-      <!-- 13 HypeSift AI -->
-      <article class="feature">
-        <div class="art rv" data-tilt>
-          <svg viewBox="0 0 400 340" role="img" aria-label="Drawing of a long landscape video strip with a sound wave passing through a sieve, coming out as three vertical phone clips with captions and scores of 76, 74 and 72">
-            <g transform="rotate(-4 104 92)">
-              <rect class="pp" x="14" y="44" width="186" height="96" rx="6"/>
-              <g class="k"><rect x="22" y="50" width="10" height="7" rx="1"/><rect x="40" y="50" width="10" height="7" rx="1"/><rect x="58" y="50" width="10" height="7" rx="1"/><rect x="76" y="50" width="10" height="7" rx="1"/><rect x="94" y="50" width="10" height="7" rx="1"/><rect x="112" y="50" width="10" height="7" rx="1"/><rect x="130" y="50" width="10" height="7" rx="1"/><rect x="148" y="50" width="10" height="7" rx="1"/><rect x="166" y="50" width="10" height="7" rx="1"/><rect x="184" y="50" width="10" height="7" rx="1"/></g>
-              <g class="k"><rect x="22" y="127" width="10" height="7" rx="1"/><rect x="40" y="127" width="10" height="7" rx="1"/><rect x="58" y="127" width="10" height="7" rx="1"/><rect x="76" y="127" width="10" height="7" rx="1"/><rect x="94" y="127" width="10" height="7" rx="1"/><rect x="112" y="127" width="10" height="7" rx="1"/><rect x="130" y="127" width="10" height="7" rx="1"/><rect x="148" y="127" width="10" height="7" rx="1"/><rect x="166" y="127" width="10" height="7" rx="1"/><rect x="184" y="127" width="10" height="7" rx="1"/></g>
-              <path class="sk" stroke-width="2.5" d="M24 92h10l6-18 8 34 7-26 6 14h12l5-8 6 10h14l7-30 9 46 7-22 6 8h14l6-12 7 18h16"/>
-              <rect class="p" x="98" y="64" width="44" height="58" rx="3"/>
-              <rect class="sk" stroke-width="2.5" x="14" y="44" width="186" height="96" rx="6"/>
-              <text x="24" y="160" font-size="10" class="k">2:53 long video</text>
-            </g>
-            <g transform="translate(0 -12)"><path class="b" d="M126 176h120l-34 46h-52z"/>
-            <path class="sk" stroke-width="2.5" d="M126 176h120l-34 46h-52zM144 190h84M156 204h60"/>
-            <path class="sk" stroke-width="2.5" stroke-dasharray="6 6" d="M186 222v14"/></g>
-            <g transform="translate(0 -26)">
-            <g transform="rotate(-6 70 284)">
-              <rect class="pp" x="44" y="236" width="54" height="96" rx="8"/><rect class="b" x="50" y="250" width="42" height="56" rx="2"/>
-              <rect class="y hlsweep" x="52" y="290" width="38" height="8"/>
-              <rect class="sk" stroke-width="2.5" x="44" y="236" width="54" height="96" rx="8"/>
-            </g>
-            <g class="bob">
-              <rect class="pp" x="158" y="244" width="58" height="92" rx="8"/><rect class="p" x="164" y="256" width="46" height="54" rx="2"/>
-              <rect class="k" x="168" y="296" width="38" height="8"/>
-              <rect class="sk" stroke-width="2.5" x="158" y="244" width="58" height="92" rx="8"/>
-            </g>
-            <g transform="rotate(5 300 270)">
-              <rect class="pp" x="276" y="226" width="54" height="96" rx="8"/><rect class="y" x="282" y="240" width="42" height="56" rx="2"/>
-              <rect class="k" x="286" y="280" width="34" height="8"/>
-              <rect class="sk" stroke-width="2.5" x="276" y="226" width="54" height="96" rx="8"/>
-            </g>
-            </g>
-            <g class="pop">
-              <circle class="y" cx="330" cy="92" r="40"/><circle class="sk" stroke-width="2.5" cx="330" cy="92" r="40"/>
-              <text x="312" y="96" font-size="24" class="k">76</text>
-              <text x="314" y="112" font-size="9" class="k">/ 100</text>
-            </g>
-            <text x="262" y="158" font-size="10" class="k">hook 78 · context 93</text>
-          </svg>
-          <div class="shot"><img loading="lazy" src="https://raw.githubusercontent.com/sidxcodes/HypeSift-AI/HEAD/docs/screenshots/results.jpg" alt="HypeSift AI results page: ranked vertical clips of an interview with face-tracked framing, captions, scores and the creator assistant"></div>
-          <button class="shot-toggle" type="button" aria-pressed="false">See it</button>
-          <span class="caption">fig. 13 — one long video in, ready-to-post shorts out</span>
-        </div>
-        <div class="txt">
-          <div class="meta"><span class="no">13</span><span class="tag">AI · video</span><span>FastAPI + Whisper + Next.js · 2026</span></div>
-          <h3 class="rv">HypeSift AI</h3>
-          <p class="deck rv">Paste a YouTube link or upload a long video, press AI Generate, get finished shorts ready to post.</p>
-          <p class="body">HypeSift transcribes the video, measures loudness, motion and scene changes, and picks the moments that work on their own. Each clip is cut on a complete thought, reframed to vertical around the speaker's face, captioned word by word and given titles, descriptions and hashtags for six platforms. Every clip shows a 0–100 score with the reasons behind it, and a browser editor and a plain-English assistant let you change anything before you download.</p>
-          <ul class="wins">
-            <li>A 2:53 video becomes <b>4 captioned, reframed shorts with post copy in 90 s</b> on a laptop GPU</li>
-            <li>A YouTube link is checked in <b>2 s</b> and a 4:27 video downloads in 1080p in <b>20 s</b>; the speech model transcribes <b>115 s of audio in 4.5 s</b></li>
-            <li><b>108 tests</b>, including full upload and YouTube-link → AI Generate → MP4 runs; 22 caption styles, auto-zoom, post scheduling; it costs <b>$0</b> to run: every model is local</li>
-          </ul>
-          <div class="stack"><span>Python</span><span>FastAPI</span><span>faster-whisper</span><span>FFmpeg</span><span>yt-dlp</span><span>OpenCV</span><span>Ollama</span><span>Next.js</span><span>TypeScript</span></div>
-          <div class="links"><a class="btn" href="https://github.com/sidxcodes/HypeSift-AI" target="_blank" rel="noopener">Code <span class="arr">↗</span></a></div>
-        </div>
-      </article>
-    </div>
-
-    <p class="also">More on <a href="https://github.com/sidxcodes" target="_blank" rel="noopener">github.com/sidxcodes</a> · Internship: AI/ML Intern at ZetaCoding Innovative Solutions (Flask + ML), Jan–Mar 2025</p>
-  </div>
-</section>
-
-<!-- ============ SKILLS ============ -->
-<section class="page skills-page" id="skills" aria-labelledby="skills-h">
-  <div class="wrap">
-    <div class="folio"><span><b>p.18</b> — Sticker sheet</span><span>Peel, drag, rearrange</span></div>
-    <div class="work-head" style="margin-bottom:0">
-      <div class="rv">
-        <span class="kicker ink-pink">Skills</span>
-        <h2 class="h-section" id="skills-h">Sticker <span class="serif">sheet</span></h2>
-      </div>
-      <p class="lede rv d1">My toolkit as stickers. Drag them around and make a mess; nobody's grading this page.</p>
-    </div>
-    <div class="sheet rv" id="sheet" aria-label="Draggable skill stickers">
-      <span class="sheet-hint">✂ drag the stickers</span>
-    </div>
-    <div class="skill-legend">
-      <div><h5><i style="background:var(--pink)"></i>Frontend</h5><p>React, Next.js, Angular 19, TypeScript, Tailwind, PWAs, Flutter, Jetpack Compose, accessible UI.</p></div>
-      <div><h5><i style="background:var(--blue)"></i>Backend</h5><p>Node.js, Express, FastAPI, Flask, REST, Socket.IO, JWT &amp; RBAC, background job queues, Docker.</p></div>
-      <div><h5><i style="background:var(--yellow)"></i>Data &amp; AI</h5><p>MongoDB, MySQL, SQLite, IndexedDB; scikit-learn, YOLO + OpenCV, Whisper speech-to-text, local LLMs with Ollama.</p></div>
-      <div><h5><i style="background:var(--ink)"></i>Craft</h5><p>Git, GitHub Actions CI, pytest, Vitest, Playwright, FFmpeg, WCAG audits, Linux, AI-assisted dev &amp; review.</p></div>
-    </div>
-    <div class="skill-legend soft-row">
-      <div><h5><i style="background:var(--paper)"></i>Soft skills</h5><p>Problem solving · Adaptability · Self-learning · Communication · Team coordination · Attention to detail.</p></div>
-      <div><h5><i style="background:var(--paper)"></i>Off the keyboard</h5><p>Fitness, workouts and sports.</p></div>
-      <div><h5><i style="background:var(--paper)"></i>Languages</h5><p>English, Hindi, Konkani.</p></div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ PLAYGROUND (teaser; games live on play.html) ============ -->
-<section class="page" id="play" aria-labelledby="play-h">
-  <div class="wrap">
-    <div class="folio"><span><b>p.20</b> — Back pages</span><span>Games, toys &amp; activities</span></div>
-    <div class="play-teaser">
-      <div class="rv">
-        <span class="kicker ink-blue">Back pages</span>
-        <h2 class="h-section" id="play-h">Activity <span class="serif">corner</span></h2>
-        <p class="lede">Every good zine ends with puzzles. Seven little toys and one full 3D survival game, on their own page so this one stays short.</p>
-        <a class="btn solid play-cta" href="play.html">Open the activity corner <span class="arr">→</span></a>
-      </div>
-      <ol class="play-list rv d1" aria-label="What's in the activity corner">
-        <li><a href="play.html#act-terminal"><b>01</b> Talk to the terminal</a></li>
-        <li><a href="play.html#act-misprint"><b>02</b> Fix the misprint</a></li>
-        <li><a href="play.html#act-poster"><b>03</b> Print your own poster</a></li>
-        <li><a href="play.html#act-price"><b>04</b> Price-a-project</a></li>
-        <li><a href="play.html#act-snake"><b>05</b> Ink Snake</a></li>
-        <li><a href="play.html#act-slide"><b>06</b> Slide the print</a></li>
-        <li><a href="play.html#act-pairs"><b>07</b> Ink pairs</a></li>
-        <li><a href="play.html#act-rustbound"><b>08</b> Rustbound, a 3D survival game</a></li>
+    <!-- ------------------------------------------------ story -->
+    <section class="story wrap" id="story" aria-labelledby="story-h">
+      <div class="head" data-in><p class="eyebrow">My story</p><h2 id="story-h">Building, <em>step by step</em></h2></div>
+      <ol class="seasons">
+        <li data-in><span>2023 to May 2025</span><h3>BCA, with Distinction</h3><p>Shivaji College, Karwar. CGPA 8.2 out of 10.</p></li>
+        <li data-in><span>Jan to Mar 2025</span><h3>AI/ML Intern at ZetaCoding</h3><p>Built Flask web apps in Python for an AI/ML project, connected the models to the app and debugged them end to end.</p></li>
+        <li data-in><span>Jul 2025 to 2027</span><h3>MCA at St Aloysius (AIMIT)</h3><p>St Aloysius Deemed to be University, Mangaluru. Learning by building full-stack and AI projects.</p></li>
+        <li data-in><span>Next</span><h3>Your team, perhaps?</h3><p>An internship now, and a full-time role after graduation.</p></li>
       </ol>
-    </div>
-  </div>
-</section>
-
-<!-- ============ RESUME ============ -->
-<section class="page resume-page" id="resume" aria-labelledby="resume-h">
-  <div class="wrap">
-    <div class="folio"><span><b>p.24</b> — Take-home copy</span><span>Cut along the dotted line</span></div>
-    <div class="coupon-wrap">
-      <div class="resume-copy rv">
-        <span class="kicker">Resume</span>
-        <h2 class="h-section" id="resume-h">Take it <span class="serif">with you</span></h2>
-        <p class="lede">One page, no fluff. Profile, education, skills, internship, projects, soft skills and interests, with real numbers. Readable by humans and by ATS bots.</p>
+      <div class="certs" data-in>
+        <div><h3>Hackathons</h3><ul><li>GATEWAYS 2026: front-end lead in a team of four, building Paroh from scratch</li><li>Problems on <a class="link" href="https://www.hackerrank.com/profile/pbhat554" target="_blank" rel="noopener">HackerRank</a></li></ul></div>
+        <div><h3>Languages</h3><ul><li>English</li><li>Hindi</li><li>Konkani</li></ul></div>
+        <div><h3>People skills</h3><ul><li>Problem solving</li><li>Adaptability</li><li>Self-learning</li><li>Communication</li><li>Team coordination</li><li>Attention to detail</li></ul></div>
       </div>
-      <div class="coupon rv d1">
-        <span class="scissors" aria-hidden="true">✂</span>
-        <div class="valid"><span>Coupon Nº120</span><span>Valid for: one interview</span></div>
-        <h3>Siddharth<br>Bhat</h3>
-        <p class="serif">Full-stack developer · AI-assisted enterprise software</p>
-        <ul>
-          <li class="done">MCA, St Aloysius (AIMIT), 2027</li>
-          <li class="done">BCA, CGPA 8.2 (Distinction)</li>
-          <li class="done">AI/ML Intern, ZetaCoding</li>
-          <li class="done">13 shipped projects</li>
-          <li>Your team, next</li>
-        </ul>
-        <div class="cover-ctas">
-          <a class="btn solid" href="assets/Siddharth-Bhat-Resume.pdf" download>Download PDF <span class="arr down">↓</span></a>
-          <a class="btn" href="assets/Siddharth-Bhat-Resume.pdf" target="_blank" rel="noopener">Read online <span class="arr">↗</span></a>
+    </section>
+
+    <!-- ------------------------------------------------ off the keyboard -->
+    <section class="discover" id="discover" aria-labelledby="discover-h">
+      <canvas id="sky" aria-hidden="true"></canvas>
+      <div class="discover-copy" data-in>
+        <p class="eyebrow">Off the keyboard, and on it</p>
+        <h2 id="discover-h">I <em>discover.</em></h2>
+        <p class="sub">I like finding out how things work, playing games, coding, solving problems and studying new technologies. Most of all, I like turning what I imagine into something real with code. Move across this space and connect the dots.</p>
+        <ul class="likes"><li>Discovering things</li><li>Playing games</li><li>Coding</li><li>Solving problems</li><li>New technologies</li><li>Imagination into code</li></ul>
+      </div>
+    </section>
+
+    <!-- ------------------------------------------------ contact -->
+    <section class="contact" id="contact" aria-labelledby="contact-h">
+      <div class="wrap">
+        <p class="eyebrow" data-in>Say hello</p>
+        <h2 id="contact-h" data-in>Let's build <em>something.</em></h2>
+        <a class="mail" data-in href="mailto:pbhat554@gmail.com">pbhat554@gmail.com</a>
+        <div class="row center" data-in>
+          <button class="btn btn-cream" type="button" id="copy">Copy email</button>
+          <a class="btn btn-ghost" href="https://linkedin.com/in/siddharthxcoder" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="btn btn-ghost" href="https://github.com/sidxcodes" target="_blank" rel="noopener">GitHub</a>
+          <a class="btn btn-ghost" href="assets/Siddharth-Bhat-Resume.pdf" download>Download résumé</a>
         </div>
-        <div class="barcode" aria-hidden="true"></div>
       </div>
-    </div>
-  </div>
-</section>
+      <footer class="wrap"><span>© <span id="year">2026</span> Siddharth Bhat</span><span>Built with HTML, CSS and JavaScript</span><a href="#top">Back to the top</a></footer>
+    </section>
+  </main>
 
-<!-- ============ CONTACT ============ -->
-<section class="page contact-page" id="contact" aria-labelledby="contact-h">
-  <div class="wrap">
-    <div class="folio"><span><b>p.26</b> — Say hello</span><span>Back cover</span></div>
-    <h2 class="say" id="contact-h">
-      <a href="mailto:pbhat554@gmail.com">
-        <span class="sr-only">Say hello</span>
-        <span class="over" aria-hidden="true"><span class="l l-blue">Say</span><span class="l l-pink">Say</span></span><br>
-        <span class="over" aria-hidden="true"><span class="l l-blue">hello.</span><span class="l l-pink">hello.</span></span>
-      </a>
-    </h2>
-    <div class="contact-row">
-      <a class="btn pink" href="mailto:pbhat554@gmail.com">pbhat554@gmail.com <span class="arr">→</span></a>
-      <a class="btn" href="https://linkedin.com/in/siddharthxcoder" target="_blank" rel="noopener">LinkedIn <span class="arr">↗</span></a>
-      <a class="btn" href="https://github.com/sidxcodes" target="_blank" rel="noopener">GitHub <span class="arr">↗</span></a>
-      <a class="btn" href="https://www.hackerrank.com/profile/pbhat554" target="_blank" rel="noopener">HackerRank <span class="arr">↗</span></a>
-    </div>
-    <div class="hire-stamp-zone">
-      <button class="btn pink" type="button" id="hireBtn">Recruiters: press to approve</button>
-      <span class="hired" id="hired" aria-live="polite"></span>
-    </div>
-
-    <div class="colophon">
-      <div><h6>Colophon</h6>Printed in two inks, Fluoro Pink &amp; Riso Blue, on warm digital paper with real grain.</div>
-      <div><h6>Type</h6>Bricolage Grotesque, Instrument Serif italic &amp; JetBrains Mono.</div>
-      <div><h6>Made with</h6>Hand-written HTML, CSS &amp; JS. Every drawing is code. <a href="brand.html">See the brand sheet →</a></div>
-      <div><h6>Based in</h6>Karwar &amp; Mangaluru, Karnataka, India. Open to internships &amp; full-time roles.</div>
-    </div>
-    <div class="foot"><span>© 2026 Siddharth Bhat · Issue Nº120</span><span>Thanks for reading ✺</span></div>
-  </div>
-</section>
-</main>
-
-<script src="js/main.js?v=14"></script>
+  <dialog class="case" id="case" aria-labelledby="case-h"></dialog>
+  <div class="toast" role="status" aria-live="polite"></div>
+  <script type="module" src="js/main.js?v=20"></script>
 </body>
 </html>

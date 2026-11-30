@@ -1,10 +1,19 @@
-# SB—120 · Siddharth Bhat's portfolio
+# Siddharth Bhat's portfolio
 
-A risograph zine about building things. Static HTML/CSS/JS, no build step.
+https://sidxcodes.github.io — static HTML, CSS and JavaScript, no build step.
 
-- `index.html`: cover, pitch, projects, skills sticker sheet, playground, resume, contact
-- `brand.html`: the brand identity sheet
-- `assets/Siddharth-Bhat-Resume.pdf`: downloadable resume (source: `../resume/siddharth-bhat-resume.tex`)
+An editorial "workshop" design: cream paper, navy ink, copper accents, Bodoni Moda and Jost.
+Every project is a blueprint with a machine drawn in code, and a circuit trace builds down the page as you scroll.
+
+- `index.html`: hero, the Abdul Kalam quote, the 20-second version, projects, skills, story, "I discover", contact
+- `js/content.js`: all project text, links and skills in one place (add a project here)
+- `js/emblem.js`: draws each project's gear machine as SVG
+- `js/main.js`: blueprints, project dialog, skills, scroll trace, the connect-the-dots canvas
+- `assets/work/`: project screenshots (1100 px JPEGs)
+- `assets/fonts/`: self-hosted Bodoni Moda, Jost and Pinyon Script (SIL Open Font License, licences included)
+- `assets/Siddharth-Bhat-Resume.pdf`: downloadable resume
+
+A spot for the twin AI is marked in `index.html`, between the projects and the skills.
 
 ## Run locally
 
@@ -14,10 +23,4 @@ python -m http.server 5520
 
 Then open http://localhost:5520.
 
-## Publish on GitHub Pages
-
-1. Create a public repo named `sidxcodes.github.io`.
-2. Push the contents of this folder to its `main` branch.
-3. The site goes live at https://sidxcodes.github.io (Settings → Pages if it doesn't appear).
-
-When you change CSS/JS, bump the `?v=` number in the HTML so browsers load the new files.
+When you change CSS or JS, bump the `?v=` number in `index.html` and in the imports at the top of `js/main.js`.
