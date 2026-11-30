@@ -1,5 +1,5 @@
-import { ALSO, NOTES, PROJECTS, SKILLS } from "./content.js?v=21";
-import { emblem } from "./emblem.js?v=21";
+import { ALSO, NOTES, PROJECTS, SKILLS } from "./content.js?v=22";
+import { emblem } from "./emblem.js?v=22";
 
 const $ = (s, r = document) => r.querySelector(s);
 const $$ = (s, r = document) => [...r.querySelectorAll(s)];
@@ -12,6 +12,44 @@ const ext = 'target="_blank" rel="noopener"';
 /* ------------------------------------------------ hero machine */
 $("#machine").innerHTML = emblem({ teeth: 16, rings: 4, hue: "copper" });
 requestAnimationFrame(() => requestAnimationFrame(() => document.documentElement.classList.add("ready")));
+
+/* ------------------------------------------------ "Recently shipped": types out one project at a time */
+const SHIPPED = [
+  ["hypesift", "turns long videos into ready-to-post shorts"],
+  ["rustbound", "a 3D survival game you can play in the browser"],
+  ["tokenomy", "cuts a company's AI bill without touching its app"],
+  ["termguard", "flags the risky lines in a contract before you sign"],
+  ["beam-share", "beams files between phones and laptops, no internet"],
+  ["potspot", "maps every pothole from a single dashcam ride"],
+  ["blackbox", "finds the change that broke production"],
+];
+{
+  const btn = $(".ship-v"), nameEl = $("b", btn), lineEl = $("span", btn);
+  let k = 0, shown = true;
+  const set = (slug, name, line, n) => {
+    const full = name + ", " + line, cut = full.slice(0, n);
+    nameEl.textContent = cut.slice(0, name.length);
+    lineEl.textContent = cut.slice(name.length);
+    btn.dataset.case = slug;
+    btn.setAttribute("aria-label", `${name}: ${line}. Open its story`);
+  };
+  const wait = (ms) => new Promise((r) => setTimeout(r, ms));
+  new IntersectionObserver(([e]) => { shown = e.isIntersecting; }).observe(btn);
+  (async () => {
+    await wait(reduce ? 4000 : 4200);
+    for (;;) {
+      while (!shown || document.hidden) await wait(500);
+      k = (k + 1) % SHIPPED.length;
+      const [slug, line] = SHIPPED[k], name = bySlug.get(slug).name, total = name.length + 2 + line.length;
+      if (reduce) { set(slug, name, line, total); await wait(4000); continue; }
+      const prev = (nameEl.textContent + lineEl.textContent).length, [ps] = [btn.dataset.case];
+      const [pname, pline] = [bySlug.get(ps).name, SHIPPED.find(([s]) => s === ps)[1]];
+      for (let n = prev; n >= 0; n -= 2) { set(ps, pname, pline, n); await wait(16); }
+      for (let n = 0; n <= total; n++) { set(slug, name, line, n); await wait(n <= name.length ? 70 : 32); }
+      await wait(3600);
+    }
+  })();
+}
 
 /* ------------------------------------------------ project blueprints */
 const links = (p, big) => {
