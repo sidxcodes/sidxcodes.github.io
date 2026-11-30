@@ -14,11 +14,11 @@
   <meta property="og:url" content="https://sidxcodes.github.io/">
   <meta property="og:image" content="https://sidxcodes.github.io/assets/work/rustbound.jpg">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg?v=22">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg?v=23">
   <link rel="preload" href="assets/fonts/bodoni.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/bodoni-italic.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/jost.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="css/style.css?v=22">
+  <link rel="stylesheet" href="css/style.css?v=23">
   <script>document.documentElement.classList.add("js");</script>
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"Person","name":"Siddharth Bhat","url":"https://sidxcodes.github.io/","jobTitle":"MCA student and full-stack developer","email":"mailto:pbhat554@gmail.com","address":{"@type":"PostalAddress","addressLocality":"Karwar","addressRegion":"Karnataka","addressCountry":"IN"},"sameAs":["https://github.com/sidxcodes","https://linkedin.com/in/siddharthxcoder","https://www.hackerrank.com/profile/pbhat554"]}
@@ -129,23 +129,58 @@
 
     <!-- ------------------------------------------------ contact -->
     <section class="contact" id="contact" aria-labelledby="contact-h">
-      <div class="wrap">
-        <p class="eyebrow" data-in>Say hello</p>
-        <h2 id="contact-h" data-in>Let's build <em>something.</em></h2>
-        <a class="mail" data-in href="mailto:pbhat554@gmail.com">pbhat554@gmail.com</a>
-        <div class="row center" data-in>
-          <button class="btn btn-cream" type="button" id="copy">Copy email</button>
-          <a class="btn btn-ghost" href="https://linkedin.com/in/siddharthxcoder" target="_blank" rel="noopener">LinkedIn</a>
-          <a class="btn btn-ghost" href="https://github.com/sidxcodes" target="_blank" rel="noopener">GitHub</a>
-          <a class="btn btn-ghost" href="assets/Siddharth-Bhat-Resume.pdf" download>Download résumé</a>
+      <div class="wrap contact-grid">
+        <div class="contact-copy">
+          <p class="eyebrow" data-in>Say hello</p>
+          <h2 id="contact-h" data-in>Let's build <em>something.</em></h2>
+          <p class="contact-sub" data-in>Fourteen projects so far. Got a role, an idea or a problem worth solving? Number fifteen could be yours.</p>
+          <div class="mail-row" data-in>
+            <a class="mail" href="mailto:pbhat554@gmail.com">pbhat554@gmail.com</a>
+            <button class="copy" type="button" id="copy" aria-label="Copy my email address">Copy</button>
+          </div>
+          <p class="clock" data-in><i aria-hidden="true"></i>It's <time id="clock">--:--</time> in Karwar, India right now.</p>
         </div>
+
+        <form class="order" id="order" data-in aria-labelledby="order-h">
+          <div class="order-head"><span id="order-h">Work order <b>Nº 15</b></span><span class="order-to">To: Siddharth Bhat</span></div>
+          <fieldset>
+            <legend>I'm writing about</legend>
+            <div class="chips">
+              <label><input type="radio" name="topic" value="An internship" checked><span>An internship</span></label>
+              <label><input type="radio" name="topic" value="A full-time role"><span>A full-time role</span></label>
+              <label><input type="radio" name="topic" value="A project idea"><span>A project idea</span></label>
+              <label><input type="radio" name="topic" value="Just saying hi"><span>Just saying hi</span></label>
+            </div>
+          </fieldset>
+          <label class="field"><span>Your name</span><input name="name" autocomplete="name" placeholder="Who's asking?"></label>
+          <label class="field"><span>A line about it</span><textarea name="note" rows="3" placeholder="What should we build together?"></textarea></label>
+          <button class="btn btn-cream order-send" type="submit">Write the email <span aria-hidden="true">→</span></button>
+          <p class="order-fine">Opens your own email app with this filled in. Nothing is sent or saved by this page.</p>
+        </form>
       </div>
-      <footer class="wrap"><span>© <span id="year">2026</span> Siddharth Bhat</span><span>Built with HTML, CSS and JavaScript</span><a href="#top">Back to the top</a></footer>
+
+      <ul class="wrap tiles" aria-label="Find me elsewhere">
+        <li data-in><a href="https://linkedin.com/in/siddharthxcoder" target="_blank" rel="noopener"><span class="t-name">LinkedIn</span><span class="t-handle">/in/siddharthxcoder</span><i aria-hidden="true">↗</i></a></li>
+        <li data-in><a href="https://github.com/sidxcodes" target="_blank" rel="noopener"><span class="t-name">GitHub</span><span class="t-handle">@sidxcodes · all 14 repos</span><i aria-hidden="true">↗</i></a></li>
+        <li data-in><a href="https://www.hackerrank.com/profile/pbhat554" target="_blank" rel="noopener"><span class="t-name">HackerRank</span><span class="t-handle">problem solving</span><i aria-hidden="true">↗</i></a></li>
+        <li data-in><a href="assets/Siddharth-Bhat-Resume.pdf" download><span class="t-name">Résumé</span><span class="t-handle">one page · PDF</span><i aria-hidden="true">↓</i></a></li>
+      </ul>
+
+      <footer class="wrap colophon">
+        <div class="made" data-in>
+          <p class="made-sign" aria-hidden="true">Siddharth</p>
+          <div>
+            <h3>Made by hand, with a helper</h3>
+            <p>I designed and coded this site myself, line by line, in plain HTML, CSS and JavaScript: no templates, no frameworks. Every gear, circuit and blueprint on it is drawn in code. AI was my pair programmer. It helped me move faster and catch my mistakes, while the ideas, the design and every final call are mine.</p>
+          </div>
+        </div>
+        <div class="foot-row"><span>© <span id="year">2026</span> Siddharth Bhat</span><span>Karwar &amp; Mangaluru, India</span><a href="#top">Back to the top <span aria-hidden="true">↑</span></a></div>
+      </footer>
     </section>
   </main>
 
   <dialog class="case" id="case" aria-labelledby="case-h"></dialog>
   <div class="toast" role="status" aria-live="polite"></div>
-  <script type="module" src="js/main.js?v=22"></script>
+  <script type="module" src="js/main.js?v=23"></script>
 </body>
 </html>

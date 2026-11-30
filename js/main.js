@@ -1,5 +1,5 @@
-import { ALSO, NOTES, PROJECTS, SKILLS } from "./content.js?v=22";
-import { emblem } from "./emblem.js?v=22";
+import { ALSO, NOTES, PROJECTS, SKILLS } from "./content.js?v=23";
+import { emblem } from "./emblem.js?v=23";
 
 const $ = (s, r = document) => r.querySelector(s);
 const $$ = (s, r = document) => [...r.querySelectorAll(s)];
@@ -257,14 +257,27 @@ if (reduce) paint(); else {
 }
 
 /* ------------------------------------------------ contact */
+const EMAIL = "pbhat554@gmail.com";
 const toast = $(".toast");
 let hide;
+const say = (text) => { toast.textContent = text; toast.classList.add("show"); clearTimeout(hide); hide = setTimeout(() => toast.classList.remove("show"), 2600); };
 $("#copy").addEventListener("click", async () => {
-  let text = "Email copied";
-  try { await navigator.clipboard.writeText("pbhat554@gmail.com"); } catch { text = "Couldn't copy. The address is pbhat554@gmail.com"; }
-  toast.textContent = text;
-  toast.classList.add("show");
-  clearTimeout(hide);
-  hide = setTimeout(() => toast.classList.remove("show"), 2200);
+  try { await navigator.clipboard.writeText(EMAIL); say("Email copied"); } catch { say(`Couldn't copy. The address is ${EMAIL}`); }
 });
 $("#year").textContent = new Date().getFullYear();
+
+// What time it is where I am, so you know when to expect a reply
+const clock = $("#clock");
+const tick2 = () => { clock.textContent = new Intl.DateTimeFormat("en-IN", { hour: "numeric", minute: "2-digit", hour12: true, timeZone: "Asia/Kolkata" }).format(new Date()); };
+tick2(); setInterval(tick2, 30000);
+
+// The work order writes the email for you, in your own mail app
+$("#order").addEventListener("submit", (e) => {
+  e.preventDefault();
+  const f = new FormData(e.currentTarget);
+  const topic = f.get("topic"), name = String(f.get("name") || "").trim(), note = String(f.get("note") || "").trim();
+  const subject = `${topic}: from your portfolio${name ? `, ${name}` : ""}`;
+  const body = `Hi Siddharth,\n\n${note || "I saw your portfolio and wanted to get in touch."}\n\n${name ? `${name}\n` : ""}`;
+  location.href = `mailto:${EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+  say("Opening your email app…");
+});
