@@ -1,5 +1,5 @@
-import { ALSO, NOTES, PROJECTS, SKILLS } from "./content.js?v=20";
-import { emblem } from "./emblem.js?v=20";
+import { ALSO, NOTES, PROJECTS, SKILLS } from "./content.js?v=21";
+import { emblem } from "./emblem.js?v=21";
 
 const $ = (s, r = document) => r.querySelector(s);
 const $$ = (s, r = document) => [...r.querySelectorAll(s)];

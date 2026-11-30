@@ -33,7 +33,7 @@ export const PROJECTS = [
   {
     slug: "tokenomy", name: "Tokenomy", by: "AI · infrastructure", year: "2026",
     tagline: "A gateway that cuts a company's AI bill without touching its app.",
-    image: null, repo: "https://github.com/sidxcodes/TOKENOMY",
+    image: "assets/work/tokenomy.jpg", repo: "https://github.com/sidxcodes/TOKENOMY",
     tech: ["Python", "FastAPI", "Ollama", "scikit-learn", "SQLite", "React", "Docker"],
     emblem: { teeth: 10, rings: 3, hue: "steel" },
     spark: "Companies pay for the same AI answer again and again, and send easy questions to their most expensive model.",
@@ -47,7 +47,7 @@ export const PROJECTS = [
   {
     slug: "taskflow", name: "TaskFlow", by: "Flagship · enterprise", year: "2026",
     tagline: "A project and team platform that behaves like enterprise software, because it is.",
-    image: null, repo: "https://github.com/sidxcodes/TaskFlow",
+    image: "assets/work/taskflow.jpg", repo: "https://github.com/sidxcodes/TaskFlow",
     tech: ["Angular 19", "Angular Material", "Express 5", "MongoDB", "Socket.IO", "Chart.js", "Claude API"],
     emblem: { teeth: 12, rings: 4, hue: "brass" },
     spark: "Teams juggle boards, calendars, chats and reports in different tools, with nobody sure who is allowed to change what.",
@@ -61,7 +61,7 @@ export const PROJECTS = [
   {
     slug: "beam-share", name: "Beam Share", by: "Cross-platform · offline", year: "2026",
     tagline: "Fast file transfer between Android, iPhone and Windows, with no internet, no router and no compression.",
-    image: null, repo: "https://github.com/sidxcodes/beam_share",
+    image: "assets/work/beam-share.jpg", repo: "https://github.com/sidxcodes/beam_share",
     tech: ["Flutter", "Dart", "Kotlin", "Swift", "C++/WinRT", "TLS", "BLAKE3"],
     emblem: { teeth: 9, rings: 4, hue: "teal" },
     spark: "Sharing files between an Android phone, an iPhone and a Windows laptop usually means the cloud, a cable or squashed photos.",
@@ -172,7 +172,7 @@ export const PROJECTS = [
   {
     slug: "paroh", name: "Paroh", by: "Hackathon · AI", year: "2026",
     tagline: "A privacy-first digital twin that learns a student only from what they approve.",
-    image: null, repo: "https://github.com/sidxcodes/paroh-twin", live: "https://paroh-twin.vercel.app",
+    image: "assets/work/paroh.jpg", repo: "https://github.com/sidxcodes/paroh-twin", live: "https://paroh-twin.vercel.app",
     tech: ["TypeScript", "React", "Voice UI", "LLM", "Vercel"],
     emblem: { teeth: 8, rings: 4, hue: "teal" },
     spark: "Built from scratch at GATEWAYS 2026 in a team of four. I was the front-end lead.",
@@ -185,7 +185,7 @@ export const PROJECTS = [
   {
     slug: "habit-tracker", name: "Habit Tracker", by: "Native Android", year: "2026",
     tagline: "\"Digital Sanctuary\": a calm habit app with streaks, progress and a mood journal.",
-    image: null, repo: "https://github.com/sidxcodes/HabitTracker",
+    image: "assets/work/habit-tracker.jpg", repo: "https://github.com/sidxcodes/HabitTracker",
     tech: ["Kotlin", "Jetpack Compose", "Material 3", "Room", "MVVM"],
     emblem: { teeth: 12, rings: 3, hue: "steel" },
     spark: "My MCA mini project, built with Megha Raykar.",
