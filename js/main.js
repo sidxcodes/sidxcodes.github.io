@@ -1,6 +1,6 @@
-import { ALSO, NOTES, PROJECTS, SKILLS } from "./content.js?v=26";
-import { emblem } from "./emblem.js?v=26";
-import { mountSiu } from "./siu-chat.js?v=26";
+import { ALSO, NOTES, PROJECTS, SKILLS } from "./content.js?v=27";
+import { emblem } from "./emblem.js?v=27";
+import { mountSiu } from "./siu-chat.js?v=27";
 
 const $ = (s, r = document) => r.querySelector(s);
 const $$ = (s, r = document) => [...r.querySelectorAll(s)];
@@ -305,5 +305,5 @@ $(".siu-fab .siu-face").innerHTML = emblem({ teeth: 12, rings: 3, hue: "copper",
 // Links like sidxcodes.github.io/#siu: the projects are drawn by this script, so jump to the section once the page is built
 if (location.hash.length > 1) {
   const target = document.getElementById(location.hash.slice(1));
-  if (target) setTimeout(() => { target.scrollIntoView({ behavior: "auto" }); if (target.id === "siu") startSiu(); }, 60);
+  if (target) setTimeout(() => { target.scrollIntoView({ behavior: "instant" }); if (target.id === "siu") startSiu(); }, 60);
 }
