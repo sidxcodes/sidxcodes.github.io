@@ -1,6 +1,6 @@
-import { ALSO, NOTES, PROJECTS, SKILLS } from "./content.js?v=27";
-import { emblem } from "./emblem.js?v=27";
-import { mountSiu } from "./siu-chat.js?v=27";
+import { ALSO, NOTES, PROJECTS, SKILLS } from "./content.js?v=28";
+import { emblem } from "./emblem.js?v=28";
+import { mountSiu } from "./siu-chat.js?v=28";
 
 const $ = (s, r = document) => r.querySelector(s);
 const $$ = (s, r = document) => [...r.querySelectorAll(s)];
