@@ -1,5 +1,6 @@
-import { ALSO, NOTES, PROJECTS, SKILLS } from "./content.js?v=23";
-import { emblem } from "./emblem.js?v=23";
+import { ALSO, NOTES, PROJECTS, SKILLS } from "./content.js?v=25";
+import { emblem } from "./emblem.js?v=25";
+import { mountSiu } from "./siu-chat.js?v=25";
 
 const $ = (s, r = document) => r.querySelector(s);
 const $$ = (s, r = document) => [...r.querySelectorAll(s)];
@@ -17,6 +18,7 @@ requestAnimationFrame(() => requestAnimationFrame(() => document.documentElement
 const SHIPPED = [
   ["hypesift", "turns long videos into ready-to-post shorts"],
   ["rustbound", "a 3D survival game you can play in the browser"],
+  ["siu", "my twin AI, answering questions about my work, with sources"],
   ["tokenomy", "cuts a company's AI bill without touching its app"],
   ["termguard", "flags the risky lines in a contract before you sign"],
   ["beam-share", "beams files between phones and laptops, no internet"],
@@ -56,14 +58,14 @@ const links = (p, big) => {
   const sm = big ? "" : " btn-sm";
   return [
     p.play && `<a class="btn btn-fill${sm}" href="${p.play}" ${ext}>Play now <span aria-hidden="true">↗</span></a>`,
-    p.live && `<a class="btn btn-fill${sm}" href="${p.live}" ${ext}>Live demo <span aria-hidden="true">↗</span></a>`,
+    p.live && (p.live.startsWith("#") ? `<a class="btn btn-fill${sm}" href="${p.live}" data-close>Try it here <span aria-hidden="true">↓</span></a>` : `<a class="btn btn-fill${sm}" href="${p.live}" ${ext}>Live demo <span aria-hidden="true">↗</span></a>`),
     p.repo && `<a class="btn btn-line${sm}" href="${p.repo}" ${ext}>Code <span aria-hidden="true">↗</span></a>`,
     p.itch && `<a class="btn btn-line${sm}" href="${p.itch}" ${ext}>itch.io <span aria-hidden="true">↗</span></a>`,
   ].filter(Boolean).join("");
 };
 
 $("#plates").innerHTML = PROJECTS.map((p, i) => `
-  <article class="plate${p.image ? "" : " no-shot"}${i < 2 ? " feature" : ""}" data-in data-slug="${p.slug}">
+  <article class="plate${p.image ? "" : " no-shot"}${i < 3 ? " feature" : ""}" data-in data-slug="${p.slug}">
     <button type="button" class="plate-open" data-case="${p.slug}" aria-label="Open the story of ${p.name}">
       <span class="plate-arch">
         ${emblem({ ...p.emblem, stand: false })}
@@ -99,7 +101,7 @@ function openCase(slug) {
   if (!dialog.open) dialog.showModal();
   dialog.scrollTop = 0;
 }
-dialog.addEventListener("click", (e) => { if (e.target === dialog || e.target.closest(".case-close")) dialog.close(); });
+dialog.addEventListener("click", (e) => { if (e.target === dialog || e.target.closest(".case-close, [data-close]")) dialog.close(); });
 document.addEventListener("click", (e) => { const c = e.target.closest("[data-case]"); if (c) openCase(c.dataset.case); });
 
 /* ------------------------------------------------ skills */
@@ -281,3 +283,21 @@ $("#order").addEventListener("submit", (e) => {
   location.href = `mailto:${EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
   say("Opening your email app…");
 });
+
+/* ------------------------------------------------ Siu, my twin AI */
+let siuChat = null;
+const siuEl = $("#siu-chat");
+const startSiu = () => (siuChat ||= mountSiu(siuEl, { openCase, toast: say }));
+// Wake Siu up a little before the section scrolls into view, then fetch its engine in the background
+new IntersectionObserver(([e], o) => { if (e.isIntersecting) { startSiu().warm(); o.disconnect(); } }, { rootMargin: "600px 0px" }).observe($("#siu"));
+// Hide the "Ask Siu" button while the chat itself is on screen
+new IntersectionObserver(([e]) => document.body.classList.toggle("siu-seen", e.isIntersecting), { rootMargin: "-30% 0px -30% 0px" }).observe($("#siu-chat"));
+document.addEventListener("click", (e) => {
+  const b = e.target.closest("[data-siu]");
+  if (!b) return;
+  if (dialog.open) dialog.close();
+  const chat = startSiu();
+  $("#siu").scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "start" });
+  setTimeout(() => (b.dataset.siu ? chat.ask(b.dataset.siu) : chat.focus()), reduce ? 0 : 700);
+});
+$(".siu-fab .siu-face").innerHTML = emblem({ teeth: 12, rings: 3, hue: "copper", stand: false });

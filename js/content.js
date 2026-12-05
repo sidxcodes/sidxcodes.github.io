@@ -31,6 +31,20 @@ export const PROJECTS = [
     ],
   },
   {
+    slug: "siu", name: "Siu", by: "AI · my twin assistant", year: "2026",
+    tagline: "My twin AI. Ask it about my projects, skills and studies, and it answers only from real facts, with sources.",
+    image: "assets/work/siu.jpg", repo: "https://github.com/sidxcodes/Siu", live: "#siu",
+    tech: ["JavaScript", "Node.js", "Express", "SQLite", "React", "BM25 search", "Gemini API"],
+    emblem: { teeth: 18, rings: 4, hue: "teal" },
+    spark: "Recruiters have a few minutes per candidate and ask the same questions every time. I wanted them to get straight, sourced answers at any hour, without a single made-up fact.",
+    built: "A search-first assistant I wrote from scratch in JavaScript. My résumé and every project README are split into small pieces and ranked with my own BM25 search engine; intent rules handle privacy, contact and the tour, and every answer is built from the best-matching facts with numbered sources. The same engine runs in a Node server (with an admin panel, SQLite and optional Gemini answers) and right inside this page with no server at all.",
+    wins: [
+      "Every answer cites its sources, and unknown questions get an honest <b>\"I don't know\"</b> plus a way to message me",
+      "<b>Simple or technical</b> answers, a <b>guided project tour</b>, follow-up suggestions and a <b>job-fit check</b>",
+      "<b>23 tests</b> covering privacy, every project, the API, admin login and the Gemini fallback",
+    ],
+  },
+  {
     slug: "tokenomy", name: "Tokenomy", by: "AI · infrastructure", year: "2026",
     tagline: "A gateway that cuts a company's AI bill without touching its app.",
     image: "assets/work/tokenomy.jpg", repo: "https://github.com/sidxcodes/TOKENOMY",

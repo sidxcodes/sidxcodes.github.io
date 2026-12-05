@@ -24,3 +24,11 @@ python -m http.server 5520
 Then open http://localhost:5520.
 
 When you change CSS or JS, bump the `?v=` number in `index.html` and in the imports at the top of `js/main.js`.
+
+## Siu, my twin AI
+
+The "Meet Siu" section runs [Siu](https://github.com/sidxcodes/Siu) right in the page, with no server: `js/siu/` is Siu's engine and knowledge, and `js/siu-chat.js` is the chat. After changing Siu, copy the new engine in with:
+
+```bash
+node tools/sync-siu.mjs
+```
