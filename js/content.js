@@ -73,6 +73,20 @@ export const PROJECTS = [
     ],
   },
   {
+    slug: "pulse", name: "PULSE", by: "MERN · real-time map", year: "2026",
+    tagline: "Players United for Leagues, Sports & Events: see who's playing near you right now, and walk over and join.",
+    image: "assets/work/pulse.jpg", repo: "https://github.com/sidxcodes/pulse",
+    tech: ["React", "Node.js", "Express", "MongoDB", "Socket.IO", "Leaflet", "OpenStreetMap"],
+    emblem: { teeth: 17, rings: 3, hue: "teal" },
+    spark: "Gully cricket, five-a-side and ranked lobbies happen all over town every evening, but you only hear about them after they're over.",
+    built: "A live map of games happening now and later: pulsing pins for live games, team matches where you pick a side, bookable club sessions, and group chat for every game, club and sport. Check-in only works within 300 m of the pin, which feeds a reliability score, and teammates give kudos after the game. One command runs it: if MongoDB isn't installed, it starts its own.",
+    wins: [
+      "<b>Socket.IO</b> keeps every map and chat live: new games, joins, reactions and \"is typing…\" show up instantly",
+      "Age-range rules, an <b>atomic last-spot guard</b> so two people can't take the same place, and <b>300 m GPS check-in</b>",
+      "<b>27 end-to-end checks</b> and 17 unit tests; demo pins are checked against the map so none land on water",
+    ],
+  },
+  {
     slug: "beam-share", name: "Beam Share", by: "Cross-platform · offline", year: "2026",
     tagline: "Fast file transfer between Android, iPhone and Windows, with no internet, no router and no compression.",
     image: "assets/work/beam-share.jpg", repo: "https://github.com/sidxcodes/beam_share",
@@ -222,7 +236,7 @@ export const SKILLS = [
 // Projects that used a skill without it being named in their short tech list
 export const ALSO = {
   Python: ["termguard", "blackbox"],
-  JavaScript: ["pixelstore", "humanize-ai", "taskflow"],
+  JavaScript: ["pixelstore", "humanize-ai", "taskflow", "pulse"],
   "Node.js": ["taskflow"],
   Express: ["taskflow"],
   MongoDB: [],
