@@ -1,6 +1,6 @@
-import { ALSO, NOTES, PROJECTS, SKILLS } from "./content.js?v=29";
-import { emblem } from "./emblem.js?v=29";
-import { mountSiu } from "./siu-chat.js?v=29";
+import { ALSO, NOTES, PROJECTS, SKILLS } from "./content.js?v=30";
+import { emblem } from "./emblem.js?v=30";
+import { mountSiu } from "./siu-chat.js?v=30";
 
 const $ = (s, r = document) => r.querySelector(s);
 const $$ = (s, r = document) => [...r.querySelectorAll(s)];
@@ -16,6 +16,10 @@ requestAnimationFrame(() => requestAnimationFrame(() => document.documentElement
 
 /* ------------------------------------------------ "Recently shipped": types out one project at a time */
 const SHIPPED = [
+  ["codeladder", "LeetCode and HackerRank in one, judged in the browser"],
+  ["webhookos", "signed webhooks with retries and a dead-letter queue"],
+  ["cronforge", "workflows that survive crashes or undo every step"],
+  ["jobshield", "spots fake job ads with machine learning"],
   ["pulse", "a live map of who's playing sports near you"],
   ["hypesift", "turns long videos into ready-to-post shorts"],
   ["rustbound", "a 3D survival game you can play in the browser"],
