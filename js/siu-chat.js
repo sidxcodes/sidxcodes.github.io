@@ -1,12 +1,12 @@
 // Siu, my twin AI, chatting right inside this page. The engine (js/siu) is copied from github.com/sidxcodes/Siu.
-import { emblem } from "./emblem.js?v=30";
+import { emblem } from "./emblem.js?v=31";
 
 const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
 const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 const local = (url) => String(url || "").replace(/^https:\/\/sidxcodes\.github\.io\//, "");
 const store = { get: (k) => { try { return localStorage.getItem(k); } catch { return null; } }, set: (k, v) => { try { localStorage.setItem(k, v); } catch { /* private window */ } } };
 let engine = null;
-export const loadSiu = () => (engine ||= import("./siu/index.js?v=30").then((m) => ({ siu: m.makeSiu(), render: m.renderMarkdown })));
+export const loadSiu = () => (engine ||= import("./siu/index.js?v=31").then((m) => ({ siu: m.makeSiu(), render: m.renderMarkdown })));
 
 const Rec = window.SpeechRecognition || window.webkitSpeechRecognition;
 const canSpeak = "speechSynthesis" in window;

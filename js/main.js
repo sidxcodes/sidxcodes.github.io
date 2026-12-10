@@ -1,12 +1,13 @@
-import { ALSO, NOTES, PROJECTS, SKILLS } from "./content.js?v=30";
-import { emblem } from "./emblem.js?v=30";
-import { mountSiu } from "./siu-chat.js?v=30";
+import { ALSO, NOTES, PROJECTS, SKILLS } from "./content.js?v=31";
+import { emblem } from "./emblem.js?v=31";
+import { mountSiu } from "./siu-chat.js?v=31";
 
 const $ = (s, r = document) => r.querySelector(s);
 const $$ = (s, r = document) => [...r.querySelectorAll(s)];
 const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
 const fine = matchMedia("(hover: hover) and (pointer: fine)").matches;
-const ROMAN = ["I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X", "XI", "XII", "XIII", "XIV", "XV", "XVI"];
+const roman = (n) => [[10, "X"], [9, "IX"], [5, "V"], [4, "IV"], [1, "I"]].reduce((out, [v, s]) => { while (n >= v) { out += s; n -= v; } return out; }, "");
+const ROMAN = Array.from({ length: 40 }, (_, i) => roman(i + 1));
 const bySlug = new Map(PROJECTS.map((p) => [p.slug, p]));
 const ext = 'target="_blank" rel="noopener"';
 
